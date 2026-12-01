@@ -1,5 +1,3 @@
-**Author:** <Anuradha Wagh / roll no 54>  
-**Course / Assignment:** Real-Time Ingestion Pipeline with Schema Drift Handling
 
 # Real-Time IoT Ingestion Pipeline with Schema-Drift Handling
 
