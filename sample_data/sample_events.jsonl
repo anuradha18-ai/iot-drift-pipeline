@@ -1,0 +1,500 @@
+{"schema_version": "v3", "device_id": "dev-999", "timestamp": 1796105812494, "temperature": 78.73, "temp_unit": "F", "battery_pct": 59, "signal": {"rssi": -44}, "location": {"lat": 28.3765, "lon": 42.4079}, "fw": "3.1.0"}
+{"device_id": "dev-001", "ts": 1796103970, "temp": 22.63, "hum": 35.9}
+{"device_id": "dev-001", "ts": 1796103970, "temp": 22.63, "hum": 35.9}
+{"schema_version": "v2", "deviceId": "dev-014", "timestamp": "2026-12-01T06:01:15.494604Z", "temperature_c": 21.39, "humidity": 67.0, "battery": {"pct": 49}, "location": {"lat": -47.7348, "lon": -28.8174}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796105757494, "temperature": 999, "temp_unit": "C", "humidity": "78.5%", "battery_pct": 51, "signal": {"rssi": -64}, "location": {"lat": -14.5759, "lon": 12.4898}, "fw": "3.1.0"}
+{"device_id": "dev-010", "ts": 1796105942, "temp": 28.17, "hum": 45.9}
+{"device_id": "dev-999", "ts": 1796105976, "temp": 14.08, "hum": 58.5}
+{"device_id": "dev-018", "ts": 1796105369, "temp": 18.16, "hum": 67.7}
+{"schema_version": "v2", "deviceId": "dev-011", "timestamp": "2026-12-01T06:09:58.494604Z", "temperature_c": 13.18, "humidity": 61.0, "battery": {"pct": 38}, "location": {"lat": -12.5242, "lon": 99.4914}, "firmware_version": "2.1.0", "pressure_hpa": 1024.7}
+{"device_id": "dev-014", "ts": 1796103878, "temp": 19.16, "hum": 79.9}
+{"schema_version": "v2", 
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796103193494, "temperature": 21.24, "temp_unit": "C", "humidity": "31.1%", "battery_pct": 38, "signal": {"rssi": -104}, "location": {"lat": -7.8282, "lon": -11.1063}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T06:04:06.494604Z", "temperature_c": 29.12, "humidity": 71.3, "battery": {"pct": 25}, "location": {"lat": 0.9195, "lon": -72.2613}, "firmware_version": "2.0.1"}
+{"device_id": "dev-001", "ts": 1796103815, "temp": 21.55, "hum": 76.1}
+{"schema_version": "v9", "device_id": "dev-003", "timestamp": 1796103271494, "temperature": 73.2, "temp_unit": "F", "humidity": "51.7%", "battery_pct": 65, "signal": {"rssi": -110}, "location": {"lat": -51.6945, "lon": 62.5445}, "fw": "3.1.0", "air_quality": {"co2_ppm": 670}}
+{"schema_version": "v2", "deviceId": "dev-007", "timestamp": "2026-12-01T05:47:40.494604Z", "temperature_c": 22.25, "humidity": 64.2, "battery": {"pct": 71}, "location": {"lat": -12.1209, "lon": 41.2049}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-001", "timestamp": 1796103859494, "temperature": 57.83, "temp_unit": "F", "humidity": "55.5%", "battery_pct": 13, "signal": {"rssi": -44}, "location": {"lat": 10.6128, "lon": -118.2742}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-016", "timestamp": "2026-12-01T06:09:51.494604Z", "temperature_c": 14.23, "humidity": 73.5, "battery": {"pct": 57}, "location": {"lat": 9.1454, "lon": -61.6807}, "firmware_version": "2.1.0", "pressure_hpa": 985.8}
+{"device_id": "dev-015", "ts": 1796102730, "temp": 20.04, "hum": 65.1}
+{"schema_version": "v3", "device_id": "dev-008", "timestamp": 1796105484494, "temperature": 75.2, "temp_unit": "F", "battery_pct": 75, "signal": {"rssi": -52}, "location": {"lat": -26.5746, "lon": -60.0465}, "fw": "3.1.0"}
+{"ts": 1796103182, "temp": 27.08, "hum": 71.7}
+{"schema_version": "v9", "device_id": "dev-013", "timestamp": 1796105182494, "temperature": 29.85, "temp_unit": "C", "humidity": "40.7%", "battery_pct": 67, "signal": {"rssi": -59}, "location": {"lat": 23.591, "lon": 55.3213}, "fw": "3.1.0", "air_quality": {"co2_ppm": 511}}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-01T06:20:19.494604Z", "temperature_c": 18.09, "humidity": 66.1, "battery": {"pct": 72}, "location": {"lat": -53.1402, "lon": 20.2026}, "firmware_version": "2.1.0", "pressure_hpa": 1037.6}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T06:19:50.494604Z", "temperature_c": 20.34, "humidity": 31.6, "battery": {"pct": 84}, "location": {"lat": 46.8345, "lon": -60.9083}, "firmware_version": "2.1.0", "pressure_hpa": 1019.4}
+{"device_id": "dev-009", "ts": 1796105432, "temp": 18.74, "hum": 61.8}
+{"device_id": "dev-003", "ts": 1796106230, "temp": 4.62, "hum": 79.8}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T06:05:01.494604Z", "temperature_c": 26.66, "humidity": 33.7, "battery": {"pct": 88}, "location": {"lat": 40.0494, "lon": 48.8496}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T05:24:32.494604Z", "temperature_c": 23.65, "humidity": 30.9, "battery": {"pct": 96}, "location": {"lat": 6.3868, "lon": -54.6364}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T05:51:07.494604Z", "temperature_c": 23.85, "humidity": 38.8, "battery": {"pct": 40}, "location": {"lat": 48.9791, "lon": -107.8083}, "firmware_version": "2.1.0", "pressure_hpa": 1000.0}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:33:52.494604Z", "temperature_c": 14.7, "humidity": 55.8, "battery": {"pct": 24}, "location": {"lat": -46.5751, "lon": 106.8122}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-005", "timestamp": 1796104508494, "temperature": 24.79, "temp_unit": "C", "humidity": "32.0%", "battery_pct": 50, "signal": {"rssi": -66}, "location": {"lat": -23.009, "lon": 95.7556}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-018", "timestamp": 1796102686494, "temperature": 16.21, "temp_unit": "C", "humidity": "33.5%", "battery_pct": 57, "signal": {"rssi": -43}, "location": {"lat": 51.5857, "lon": 87.5054}, "fw": "3.1.0", "air_quality": {"co2_ppm": 873}}
+{"device_id": "dev-008", "ts": 1796105176, "temp": 25.86, "hum": 33.8}
+{"device_id": "dev-012", "ts": 1796105018, "temp": 26.34, "hum": 37.3}
+{"device_id": "dev-017", "ts": 1796104631, "temp": 12.85, "hum": 62.4}
+{"schema_version": "v2", "deviceId": "dev-009", "timestamp": "2026-12-01T06:21:52.494604Z", "temperature_c": 26.15, "humidity": 65.1, "battery": {"pct": 54}, "location": {"lat": -22.3587, "lon": 25.4901}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796106262494, "temperature": 25.36, "temp_unit": "C", "humidity": "53.6%", "battery_pct": 30, "signal": {"rssi": -86}, "location": {"lat": 36.7813, "lon": 44.8457}, "fw": "3.1.0"}
+{"device_id": "dev-020", "ts": 1796104983, "temp": 20.66, "hum": 74.5}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T05:38:14.494604Z", "temperature_c": 19.79, "humidity": 66.1, "battery": {"pct": 5}, "location": {"lat": -39.1167, "lon": 16.5853}, "firmware_version": "2.0.1"}
+{"schema_version": "v9", "device_id": "dev-020", "timestamp": 1796103587494, "temperature": 19.63, "temp_unit": "C", "humidity": "62.2%", "battery_pct": 89, "signal": {"rssi": -50}, "location": {"lat": 1.3409, "lon": 70.4965}, "fw": "3.1.0", "air_quality": {"co2_ppm": 739}}
+{"device_id": "dev-008", "ts": 1796103513, "temp": 26.85, "hum": 42.1}
+{"device_id": "dev-015", "ts": 1796104571, "temp": 26.94, "hum": 64.5}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T05:31:20.494604Z", "temperature_c": 17.71, "humidity": 48.4, "battery": {"pct": 11}, "location": {"lat": -38.8936, "lon": 109.9119}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T05:29:46.494604Z", "temperature_c": 16.0, "humidity": 55.7, "battery": {"pct": 97}, "location": {"lat": -21.9242, "lon": 61.26}, "firmware_version": "2.0.1"}
+{"device_id": "dev-015", "ts": 1796105617, "temp": 23.36, "hum": 65.9}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T06:08:09.494604Z", "temperature_c": 21.69, "humidity": 40.7, "battery": {"pct": 22}, "location": {"lat": -27.3942, "lon": -43.2697}, "firmware_version": "2.1.0", "pressure_hpa": 1003.0}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796104599494, "temperature": 75.16, "temp_unit": "F", "humidity": "43.2%", "battery_pct": 79, "signal": {"rssi": -42}, "location": {"lat": -4.0891, "lon": -105.0562}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-001", "timestamp": 1796104828494, "temperature": 20.51, "temp_unit": "C", "humidity": "74.0%", "battery_pct": 33, "signal": {"rssi": -102}, "location": {"lat": 40.2874, "lon": 9.1729}, "fw": "3.1.0", "air_quality": {"co2_ppm": 623}}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T05:35:02.494604Z", "temperature_c": 26.74, "humidity": 34.1, "battery": {"pct": 8}, "location": {"lat": -3.9132, "lon": -89.3693}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:40:36.494604Z", "temperature_c": 12.95, "humidity": 35.0, "battery": {"pct": 48}, "location": {"lat": -28.7812, "lon": -41.4354}, "firmware_version": "2.0.1"}
+{"device_id": "dev-014", "ts": 1796105235, "temp": 26.35, "hum": 70.9}
+{"device_id": "dev-999", "ts": 1796106104, "temp": 22.33, "hum": 36.0}
+{"schema_version": "v3", "device_id": "dev-009", "timestamp": 1796103127494, "temperature": 9.78, "temp_unit": "C", "battery_pct": 25, "signal": {"rssi": -79}, "location": {"lat": 12.7071, "lon": 111.2963}, "fw": "3.1.0", "hum": "n/a"}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T05:57:24.494604Z", "temperature_c": 25.1, "humidity": 57.6, "battery": {"pct": 43}, "location": {"lat": 39.6686, "lon": -61.7161}, "firmware_version": "2.0.1"}
+{"device_id": "dev-019", 
+{"device_id": "dev-016", "ts": 1796105836, "temp": 17.67, "hum": 74.0}
+{"device_id": "dev-018", "ts": 1796103096, "temp": 23.92, "hum": 51.6}
+{"device_id": "dev-015", "ts": 1796105270, "temp": 22.02, "hum": 61.8}
+{"schema_version": "v3", "device_id": "dev-009", "timestamp": 1796103827494, "temperature": 59.92, "temp_unit": "F", "humidity": "63.6%", "battery_pct": 97, "signal": {"rssi": -92}, "location": {"lat": -26.8478, "lon": -117.5637}, "fw": "3.1.0"}
+{"device_id": "dev-999", "ts": 1796103353, "temp": 13.14, "hum": 30.1}
+{"device_id": "dev-014", "ts": 1796103213, "temp": 22.51, "hum": 55.3}
+{"schema_version": "v9", "device_id": "dev-018", "timestamp": 1796103147494, "temperature": 20.8, "temp_unit": "C", "humidity": "65.6%", "battery_pct": 17, "signal": {"rssi": -64}, "location": {"lat": -26.82, "lon": 21.5009}, "fw": "3.1.0", "air_quality": {"co2_ppm": 584}}
+{"schema_version": "v9", "device_id": "dev-018", "timestamp": 1796103147494, "temperature": 20.8, "temp_unit": "C", "humidity": "65.6%", "battery_pct": 17, "signal": {"rssi": -64}, "location": {"lat": -26.82, "lon": 21.5009}, "fw": "3.1.0", "air_quality": {"co2_ppm": 584}}
+{"device_id": "dev-009", "ts": 1796106082, "temp": 18.97, "hum": 78.6}
+{"schema_version": "v2", "deviceId": "dev-019", "timestamp": "2026-12-01T06:05:04.494604Z", "temperature_c": 16.71, "humidity": 35.1, "battery": {"pct": 13}, "location": {"lat": -53.8348, "lon": 105.8553}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796105647494, "temperature": 73.45, "temp_unit": "F", "humidity": "33.2%", "battery_pct": 58, "signal": {"rssi": -68}, "location": {"lat": 7.5408, "lon": -47.0795}, "fw": "3.1.0"}
+{"device_id": "dev-010", "ts": 1796102745, "temp": 17.51, "hum": 56.3}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T06:13:45.494604Z", "temperature_c": 19.21, "humidity": 38.2, "battery": {"pct": 93}, "location": {"lat": 6.2391, "lon": -82.4322}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T05:36:29.494604Z", "temperature_c": 23.22, "humidity": 37.8, "battery": {"pct": 30}, "location": {"lat": -28.2534, "lon": 69.8995}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-009", "timestamp": "2026-12-01T05:28:03.494604Z", "temperature_c": 20.52, "humidity": 32.8, "battery": {"pct": 77}, "location": {"lat": -52.8434, "lon": 70.2309}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796103402494, "temperature": 18.74, "temp_unit": "C", "battery_pct": 82, "signal": {"rssi": -72}, "location": {"lat": -7.4689, "lon": 23.5288}, "fw": "3.1.0"}
+{"device_id": "dev-019", "ts": 1796103864, "temp": 24.29, "hum": 77.3}
+{"device_id": "dev-999", "ts": 1796104457, "temp": 24.73, "hum": 57.2}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T06:01:58.494604Z", "temperature_c": 20.41, "humidity": 47.6, "battery": {"pct": 75}, "location": {"lat": -0.5437, "lon": 39.02}, "firmware_version": "2.1.0", "pressure_hpa": 985.3}
+{"device_id": "dev-013", "ts": 1796102726, "temp": 7.17, "hum": 61.2}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796105435494, "temperature": 69.15, "temp_unit": "F", "humidity": "39.7%", "battery_pct": 8, "signal": {"rssi": -70}, "location": {"lat": -44.2784, "lon": -50.873}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796105435494, "temperature": 69.15, "temp_unit": "F", "humidity": "39.7%", "battery_pct": 8, "signal": {"rssi": -70}, "location": {"lat": -44.2784, "lon": -50.873}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-008", "timestamp": 1796102822494, "temperature": 26.75, "temp_unit": "C", "humidity": "31.5%", "battery_pct": 39, "signal": {"rssi": -93}, "location": {"lat": 39.8572, "lon": -0.3899}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796105676494, "temperature": 19.11, "temp_unit": "C", "humidity": "46.1%", "battery_pct": 40, "signal": {"rssi": -93}, "location": {"lat": 50.6242, "lon": 1.9778}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T06:05:10.494604Z", "temperature_c": 20.57, "humidity": 56.9, "battery": {"pct": 66}, "location": {"lat": 19.1929, "lon": 87.6625}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-015", "timestamp": "2026-12-01T06:02:30.494604Z", "temperature_c": 12.58, "humidity": 72.8, "battery": {"pct": 57}, "location": {"lat": 57.693, "lon": -62.6867}, "firmware_version": "2.1.0", "pressure_hpa": 1024.7}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796103550494, "temperature": 75.04, "temp_unit": "F", "battery_pct": 17, "signal": {"rssi": -96}, "location": {"lat": 55.7789, "lon": -89.7009}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796103550494, "temperature": 75.04, "temp_unit": "F", "battery_pct": 17, "signal": {"rssi": -96}, "location": {"lat": 55.7789, "lon": -89.7009}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T06:13:56.494604Z", "temperature_c": 14.99, "humidity": 29.1, "battery": {"pct": 55}, "location": {"lat": 33.783, "lon": -56.3945}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-01T05:58:32.494604Z", "temperature_c": 28.73, "humidity": 73.8, "battery": {"pct": 35}, "location": {"lat": -1.4463, "lon": 9.8438}, "firmware_version": "2.0.1"}
+{"device_id": "dev-003", "ts": 1796104491, "temp": 20.01, "hum": 78.8}
+{"device_id": "dev-003", "ts": 1796104491, "temp": 20.01, "hum": 78.8}
+{"device_id": "dev-002", "ts": 1796105067, "temp": 18.66, "hum": 38.4}
+{"device_id": "dev-008", 
+{"schema_version": "v9", "device_id": "dev-010", "timestamp": 1796103493494, "temperature": 20.12, "temp_unit": "C", "humidity": "77.0%", "battery_pct": 63, "signal": {"rssi": -78}, "location": {"lat": 58.5182, "lon": -48.203}, "fw": "3.1.0", "air_quality": {"co2_ppm": 596}}
+{"device_id": "dev-013", "ts": 1796103926, "temp": 21.43, "hum": 44.7}
+{"device_id": "dev-013", "ts": 1796103926, "temp": 21.43, "hum": 44.7}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796103785494, "temperature": 71.08, "temp_unit": "F", "humidity": "74.7%", "battery_pct": 29, "signal": {"rssi": -72}, "location": {"lat": 33.0889, "lon": -64.7716}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-005", "timestamp": 1796103695494, "temperature": 54.59, "temp_unit": "F", "battery_pct": 51, "signal": {"rssi": -56}, "location": {"lat": 15.295, "lon": -110.5386}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-006", "timestamp": 1796105446494, "temperature": 79.16, "temp_unit": "F", "humidity": "78.4%", "battery_pct": 66, "signal": {"rssi": -77}, "location": {"lat": 3.7023, "lon": 99.2369}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T06:14:52.494604Z", "temperature_c": 26.6, "humidity": 66.5, "battery": {"pct": 55}, "location": {"lat": -32.9262, "lon": 42.3177}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T06:23:31.494604Z", "temperature_c": 21.77, "humidity": 45.3, "battery": {"pct": 86}, "location": {"lat": 29.8814, "lon": -57.0813}, "firmware_version": "2.0.1"}
+{"device_id": "dev-001", "ts": 1796103731, "temp": 24.56, "hum": 73.6}
+{"device_id": "dev-010", "ts": 1796103609, "temp": 19.7, "hum": 77.0}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-01T05:55:52.494604Z", "temperature_c": 23.49, "humidity": 57.3, "battery": {"pct": 67}, "location": {"lat": 27.1919, "lon": 92.4993}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T06:09:39.494604Z", "temperature_c": 10.51, "humidity": 72.0, "battery": {"pct": 87}, "location": {"lat": -48.0774, "lon": 44.5633}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T05:26:35.494604Z", "temperature_c": 26.27, "humidity": 70.3, "battery": {"pct": 7}, "location": {"lat": -48.9992, "lon": -69.0946}, "firmware_version": "2.1.0", "pressure_hpa": 1000.0}
+{"schema_version": "v9", "device_id": "dev-007", "timestamp": 1796105987494, "temperature": 25.06, "temp_unit": "C", "humidity": "57.3%", "battery_pct": 81, "signal": {"rssi": -40}, "location": {"lat": 37.5664, "lon": -64.0803}, "fw": "3.1.0", "air_quality": {"co2_ppm": 474}}
+{"schema_version": "v9", "device_id": "dev-006", "timestamp": 1796105818494, "temperature": 61.57, "temp_unit": "F", "humidity": "61.4%", "battery_pct": 46, "signal": {"rssi": -42}, "location": {"lat": -56.9064, "lon": -116.4335}, "fw": "3.1.0", "air_quality": {"co2_ppm": 426}}
+{"device_id": "dev-004", "ts": 1796103214, "temp": 27.02, "hum": 44.9}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T06:03:53.494604Z", "temperature_c": 24.12, "humidity": 50.2, "battery": {"pct": 56}, "location": {"lat": 55.6831, "lon": -105.4019}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-015", "timestamp": "2026-12-01T06:19:27.494604Z", "temperature_c": 25.55, "humidity": 33.2, "battery": {"pct": 96}, "location": {"lat": -44.857, "lon": 29.8362}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-015", "timestamp": 1796104198494, "temperature": 19.39, "temp_unit": "C", "humidity": "58.3%", "battery_pct": 75, "signal": {"rssi": -67}, "location": {"lat": -48.0986, "lon": 48.4271}, "fw": "3.1.0"}
+{"device_id": "dev-015", "ts": 1796279068, "temp": 20.07, "hum": 48.5}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:55:00.494604Z", "temperature_c": 23.13, "humidity": 30.3, "battery": {"pct": 80}, "location": {"lat": 28.6555, "lon": 74.8246}, "firmware_version": "2.0.1"}
+{"device_id": "dev-014", "ts": 1796104820, "temp": 30.34, "hum": 48.3}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T05:39:39.494604Z", "temperature_c": 13.51, "humidity": 51.5, "battery": {"pct": 19}, "location": {"lat": 41.673, "lon": -35.9726}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796103125494, "temperature": 76.77, "temp_unit": "F", "humidity": "60.3%", "battery_pct": 28, "signal": {"rssi": -74}, "location": {"lat": -56.8495, "lon": 102.9802}, "fw": "3.1.0"}
+{"device_id": "dev-001", "ts": 1796105525, "temp": 15.73, "hum": "n/a"}
+{"schema_version": "v2", "deviceId": "dev-007", "timestamp": "2026-12-01T05:58:48.494604Z", "temperature_c": 18.0, "humidity": 45.4, "battery": {"pct": 15}, "location": {"lat": 26.5915, "lon": 66.4405}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T05:38:28.494604Z", "temperature_c": 24.2, "humidity": 29.5, "battery": {"pct": 58}, "location": {"lat": -6.8264, "lon": -18.2365}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-014", "timestamp": "2026-12-01T06:16:54.494604Z", "temperature_c": 20.44, "humidity": 51.8, "battery": {"pct": 81}, "location": {"lat": 20.0559, "lon": -109.0998}, "firmware_version": "2.1.0", "pressure_hpa": 992.3}
+{"device_id": "dev-009", "ts": 1796105083, "temp": 29.37, "hum": 43.0}
+{"device_id": "dev-012", "ts": 1796105973, "temp": 15.43, "hum": 49.0}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796105797494, "temperature": 80.53, "temp_unit": "F", "battery_pct": 93, "signal": {"rssi": -86}, "location": {"lat": 55.944, "lon": -78.7504}, "fw": "3.1.0"}
+{"device_id": "dev-019", "ts": 1796104628, "temp": 17.04, "hum": 42.1}
+{"device_id": "dev-012", "ts": 1796104830, "temp": 21.25, "hum": 65.0}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T06:19:20.494604Z", "temperature_c": 25.8, "humidity": 52.2, "battery": {"pct": 77}, "location": {"lat": 30.5335, "lon": 62.3705}, "firmware_version": "2.0.1"}
+{"ts": 1796104974, "temp": 29.72, "hum": 33.3}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796104377494, "temperature": 20.37, "temp_unit": "C", "humidity": "70.7%", "battery_pct": 69, "signal": {"rssi": -89}, "location": {"lat": -50.7923, "lon": 87.42}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T05:53:46.494604Z", "temperature_c": 22.51, "humidity": 75.0, "battery": {"pct": 69}, "location": {"lat": 8.5988, "lon": -74.8225}, "firmware_version": "2.1.0", "pressure_hpa": 983.7}
+{"schema_version": "v2", "deviceId": "dev-011", "timestamp": "2026-12-01T05:35:43.494604Z", "temperature_c": 28.22, "humidity": 27.2, "battery": {"pct": 83}, "location": {"lat": 24.9146, "lon": 117.8366}, "firmware_version": "2.1.0", "pressure_hpa": 1002.4}
+{"device_id": "dev-011", "ts": 1796103488, "temp": 25.64, "hum": 57.9}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:24:52.494604Z", "temperature_c": 23.21, "humidity": 61.5, "battery": {"pct": 89}, "location": {"lat": 50.0096, "lon": -45.5444}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T05:46:19.494604Z", "temperature_c": 23.67, "humidity": 45.7, "battery": {"pct": 99}, "location": {"lat": 34.9994, "lon": 75.1643}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-014", "timestamp": "2026-12-01T05:49:46.494604Z", "temperature_c": 18.93, "humidity": 34.9, "battery": {"pct": 33}, "location": {"lat": -34.2969, "lon": 107.4404}, "firmware_version": "2.0.1"}
+{"device_id": "dev-004", "ts": 1796104189, "temp": 25.62, "hum": 67.4}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T06:13:57.494604Z", "temperature_c": 26.94, "humidity": 67.4, "battery": {"pct": 57}, "location": {"lat": 37.0852, "lon": -80.2706}, "firmware_version": "2.0.1"}
+{"device_id": "dev-020", "ts": 1796105101, "temp": 30.04, "hum": 66.4}
+{"schema_version": "v2", "deviceId": "dev-007", "timestamp": "2026-12-01T05:59:22.494604Z", "temperature_c": 19.17, "humidity": 49.2, "battery": {"pct": 58}, "location": {"lat": 32.3326, "lon": 66.7498}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T05:24:53.494604Z", "temperature_c": 16.15, "humidity": 38.8, "battery": {"pct": 18}, "location": {"lat": 16.9415, "lon": 89.7881}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103143494, "temperature": 24.92, "temp_unit": "C", "humidity": "53.2%", "battery_pct": 49, "signal": {"rssi": -43}, "location": {"lat": 39.7256, "lon": -97.9887}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796105934494, "temperature": 26.62, "temp_unit": "C", "battery_pct": 23, "signal": {"rssi": -57}, "location": {"lat": -56.6175, "lon": 103.3982}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-005", "timestamp": 1796103160494, "temperature": 20.5, "temp_unit": "C", "humidity": "25.3%", "battery_pct": 98, "signal": {"rssi": -107}, "location": {"lat": -50.4929, "lon": -58.5783}, "fw": "3.1.0"}
+{"device_id": "dev-004", "ts": 1796106073, "temp": 16.76, "hum": 38.1}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T05:49:18.494604Z", "temperature_c": 14.91, "humidity": 41.0, "battery": {"pct": 28}, "location": {"lat": -59.8123, "lon": -35.3242}, "firmware_version": "2.0.1"}
+{"device_id": "dev-003", "ts": 1796104114, "temp": 999, "hum": 54.9}
+{"device_id": "dev-012", "ts": 1796105230, "temp": 21.92, "hum": 28.7}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T05:47:12.494604Z", "temperature_c": 17.3, "humidity": 43.6, "battery": {"pct": 94}, "location": {"lat": 17.1355, "lon": 79.2921}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-015", "timestamp": "2026-12-01T06:21:57.494604Z", "temperature_c": 21.6, "humidity": "n/a", "battery": {"pct": 74}, "location": {"lat": -54.9713, "lon": 104.009}, "firmware_version": "2.0.1"}
+{"device_id": "dev-010", "ts": 1796104806, "temp": 23.44, "hum": 72.4}
+{"device_id": "dev-015", "ts": 1796104685, "temp": 20.29, "hum": 63.1}
+{"device_id": "dev-006", "ts": 1796104034, "temp": 24.73, "hum": 41.2}
+{"schema_version": "v2", "deviceId": "dev-015", "timestamp": "2026-12-01T06:00:29.494604Z", "temperature_c": 14.39, "humidity": 75.1, "battery": {"pct": 12}, "location": {"lat": 13.7822, "lon": -15.6143}, "firmware_version": "2.1.0", "pressure_hpa": 1018.3}
+{"device_id": "dev-006", "ts": 1796106141, "temp": 24.63, "hum": 32.9}
+{"device_id": "dev-013", "ts": 1796103945, "temp": 24.83, "hum": 49.7}
+{"schema_version": "v2", "deviceId": "dev-009", "timestamp": "2026-12-01T06:07:26.494604Z", "temperature_c": 22.58, "humidity": 77.8, "battery": {"pct": 76}, "location": {"lat": -56.8904, "lon": -75.3485}, "firmware_version": "2.1.0", "pressure_hpa": 1026.5}
+{"device_id": "dev-020", "ts": 1796105099, "temp": 15.74, "hum": 36.0}
+{"schema_version": "v3", "device_id": "dev-011", "timestamp": 1796103533494, "temperature": 4.96, "temp_unit": "C", "humidity": "44.1%", "battery_pct": 96, "signal": {"rssi": -62}, "location": {"lat": -52.2073, "lon": 10.1211}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-007", "timestamp": 1796103024494, "temperature": 27.68, "temp_unit": "C", "battery_pct": 83, "signal": {"rssi": -51}, "location": {"lat": 6.4826, "lon": -31.4613}, "fw": "3.1.0"}
+{"device_id": "dev-016", "ts": 1796104115, "temp": 28.77, "hum": 47.6}
+{"device_id": "dev-017", "ts": 1796104857, "temp": 28.5, "hum": 55.3}
+{"device_id": "dev-017", "ts": 1796105642, "temp": 28.78, "hum": 41.7}
+{"device_id": "dev-003", "ts": 1796105242, "temp": 26.14, "hum": 40.1}
+{"schema_version": "v3", "device_id": "dev-006", "timestamp": 1796103570494, "temperature": 92.86, "temp_unit": "F", "battery_pct": 8, "signal": {"rssi": -50}, "location": {"lat": 48.2401, "lon": -38.9713}, "fw": "3.1.0"}
+{"device_id": "dev-999", "ts": 1796105405, "temp": 22.55, "hum": 60.1}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T06:04:10.494604Z", "temperature_c": 16.84, "humidity": 49.9, "battery": {"pct": 64}, "location": {"lat": 22.6336, "lon": -82.0607}, "firmware_version": "2.1.0", "pressure_hpa": 1016.4}
+{"device_id": "dev-012", "ts": 1796104635, "temp": 25.28, "hum": 55.9}
+{"device_id": "dev-013", "ts": 1796102729, "temp": 25.52, "hum": 58.8}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:50:28.494604Z", "temperature_c": 27.61, "humidity": 73.3, "battery": {"pct": 63}, "location": {"lat": -0.3156, "lon": -98.3882}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T06:05:16.494604Z", "temperature_c": 21.86, "humidity": 52.2, "battery": {"pct": 73}, "location": {"lat": 45.8807, "lon": 37.0224}, "firmware_version": "2.1.0", "pressure_hpa": 986.4}
+{"device_id": "dev-012", "ts": 1796103140, "temp": 20.75, "hum": 27.8}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:38:02.494604Z", "temperature_c": 22.87, "humidity": 58.6, "battery": {"pct": 48}, "location": {"lat": -44.5604, "lon": -96.7964}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:49:43.494604Z", "temperature_c": 20.83, "humidity": 27.1, "battery": {"pct": 24}, "location": {"lat": 25.631, "lon": 72.9518}, "firmware_version": "2.0.1"}
+{"device_id": "dev-020", "ts": 1796104964, "temp": 22.83, "hum": 33.9}
+{"device_id": "dev-019", "ts": 1796105041, "temp": 21.1, "hum": 43.2}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:52:05.494604Z", "temperature_c": 22.14, "humidity": 39.6, "battery": {"pct": 34}, "location": {"lat": 18.6709, "lon": 113.2936}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-999", "timestamp": 1796103315494, "temperature": 59.0, "temp_unit": "F", "humidity": "33.1%", "battery_pct": 7, "signal": {"rssi": -96}, "location": {"lat": 21.6872, "lon": -112.4231}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-014", "timestamp": 1796104213494, "temperature": 59.81, "temp_unit": "F", "humidity": "67.6%", "battery_pct": 22, "signal": {"rssi": -106}, "location": {"lat": 50.4625, "lon": 89.4763}, "fw": "3.1.0", "air_quality": {"co2_ppm": 566}}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796104983494, "temperature": 27.34, "temp_unit": "C", "humidity": "54.3%", "battery_pct": 93, "signal": {"rssi": -73}, "location": {"lat": 5.5528, "lon": 42.2085}, "fw": "3.1.0"}
+{"device_id": "dev-018", "ts": 1796105046, "temp": 20.51, "hum": 37.4}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T05:46:13.494604Z", "temperature_c": 30.15, "humidity": 40.0, "battery": {"pct": 55}, "location": {"lat": -45.3751, "lon": 42.3893}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T06:21:36.494604Z", "temperature_c": 18.4, "humidity": 40.8, "battery": {"pct": 37}, "location": {"lat": 25.697, "lon": -36.8728}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-009", "timestamp": "2026-12-01T05:46:06.494604Z", "temperature_c": 21.1, "humidity": 58.9, "battery": {"pct": 72}, "location": {"lat": 10.4197, "lon": -61.8101}, "firmware_version": "2.1.0", "pressure_hpa": 994.0}
+{"schema_version": "v3", "device_id": "dev-016", "timestamp": 1796105857494, "temperature": 66.99, "temp_unit": "F", "humidity": "62.5%", "battery_pct": 88, "signal": {"rssi": -100}, "location": {"lat": -43.504, "lon": 111.4845}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-011", "timestamp": 1796105099494, "temperature": 15.36, "temp_unit": "C", "humidity": "29.9%", "battery_pct": 27, "signal": {"rssi": -93}, "location": {"lat": 8.896, "lon": 8.4365}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796103041494, "temperature": 13.33, "temp_unit": "C", "humidity": "52.2%", "battery_pct": 6, "signal": {"rssi": -78}, "location": {"lat": 52.393, "lon": 110.9115}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T05:53:27.494604Z", "temperature_c": 28.25, "humidity": 52.2, "battery": {"pct": 29}, "location": {"lat": 52.6273, "lon": 84.2543}, "firmware_version": "2.0.1"}
+{"device_id": "dev-999", "ts": 1796105215, "temp": 21.57, "hum": 64.5}
+{"device_id": "dev-999", "ts": 1796104608, "temp": 24.8, "hum": 29.8}
+{"schema_version": "v3", "device_id": "dev-008", "timestamp": 1796279068000, "temperature": 62.01, "temp_unit": "F", "humidity": "66.5%", "battery_pct": 88, "signal": {"rssi": -86}, "location": {"lat": 54.4842, "lon": -47.533}, "fw": "3.1.0"}
+{"device_id": "dev-010", "ts": 1796105614, "temp": 17.1, "hum": 74.2}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T06:15:21.494604Z", "temperature_c": 25.31, "humidity": 51.3, "battery": {"pct": 94}, "location": {"lat": -5.4026, "lon": 117.3211}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-007", "timestamp": 1796103148494, "temperature": 71.83, "temp_unit": "F", "battery_pct": 77, "signal": {"rssi": -54}, "location": {"lat": -50.1756, "lon": -12.7805}, "fw": "3.1.0"}
+{"device_id": "dev-019", "ts": 1796104070, "temp": 30.38, "hum": 33.2}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T05:54:04.494604Z", "temperature_c": 23.98, "humidity": 53.2, "battery": {"pct": 44}, "location": {"lat": -5.1842, "lon": -106.1432}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-007", "timestamp": "2026-12-03T06:24:28.494604+00:00", "temperature_c": 16.87, "humidity": 29.0, "battery": {"pct": 12}, "location": {"lat": -9.1563, "lon": 48.0924}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T06:04:53.494604Z", "temperature_c": 14.81, "humidity": 67.1, "battery": {"pct": 53}, "location": {"lat": 57.4, "lon": 35.0114}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103472494, "temperature": 79.95, "temp_unit": "F", "humidity": "78.0%", "battery_pct": 73, "signal": {"rssi": -90}, "location": {"lat": 44.9464, "lon": -88.0824}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-001", "timestamp": 1796103171494, "temperature": 79.11, "temp_unit": "F", "humidity": "62.0%", "battery_pct": 49, "signal": {"rssi": -59}, "location": {"lat": 5.3334, "lon": 7.6641}, "fw": "3.1.0", "air_quality": {"co2_ppm": 879}}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796102953494, "temperature": 72.68, "temp_unit": "F", "humidity": "61.3%", "battery_pct": 13, "signal": {"rssi": -52}, "location": {"lat": 13.7908, "lon": 104.6971}, "fw": "3.1.0"}
+{"device_id": "dev-002", "ts": 1796105266, "temp": 21.7, "hum": 37.9}
+{"device_id": "dev-019", "ts": 1796104962, "temp": 16.94, "hum": 56.8}
+{"schema_version": "v2", "deviceId": "dev-014", "timestamp": "2026-12-01T06:03:58.494604Z", "temperature_c": 21.0, "humidity": 57.5, "battery": {"pct": 76}, "location": {"lat": 28.2255, "lon": -77.968}, "firmware_version": "2.0.1"}
+{"device_id": "dev-013", "ts": 1796103050, "temp": 28.3, "hum": 53.8}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T06:03:57.494604Z", "temperature_c": 23.75, "humidity": 50.5, "battery": {"pct": 72}, "location": {"lat": -53.0851, "lon": -20.9574}, "firmware_version": "2.1.0", "pressure_hpa": 994.6}
+{"device_id": "dev-015", "ts": 1796102799, "temp": 19.82, "hum": 45.4}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796105498494, "temperature": 75.63, "temp_unit": "F", "humidity": "61.9%", "battery_pct": 6, "signal": {"rssi": -67}, "location": {"lat": -33.958, "lon": -69.8666}, "fw": "3.1.0"}
+{"device_id": "dev-016", "ts": 1796105275, "temp": 15.73, "hum": 63.3}
+{"schema_version": "v3", "device_id": "dev-999", "timestamp": 1796104797494, "temperature": 20.31, "temp_unit": "C", "humidity": "73.6%", "battery_pct": 45, "signal": {"rssi": -66}, "location": {"lat": -4.0795, "lon": 72.676}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T05:33:52.494604Z", "temperature_c": 26.41, "humidity": 33.0, "battery": {"pct": 58}, "location": {"lat": -28.7071, "lon": 104.342}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-019", "timestamp": "2026-12-01T05:27:35.494604Z", "temperature_c": 22.17, "humidity": 76.9, "battery": {"pct": 97}, "location": {"lat": -19.4923, "lon": 63.2066}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-012", "timestamp": 1796105575494, "temperature": 28.32, "temp_unit": "C", "battery_pct": 12, "signal": {"rssi": -107}, "location": {"lat": 5.5856, "lon": -75.8285}, "fw": "3.1.0"}
+{"device_id": "dev-002", "ts": 1796279068, "temp": 24.72, "hum": 59.7}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:51:29.494604Z", "temperature_c": 22.11, "humidity": 61.3, "battery": {"pct": 7}, "location": {"lat": -58.1122, "lon": 7.731}, "firmware_version": "2.0.1"}
+{"device_id": "dev-001", "ts": 1796104211, "temp": 24.89, "hum": 69.3}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T06:06:14.494604Z", "temperature_c": 15.1, "humidity": 68.7, "battery": {"pct": 36}, "location": {"lat": -50.5177, "lon": 110.2315}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:39:51.494604Z", "temperature_c": 29.23, "humidity": 26.7, "battery": {"pct": 86}, "location": {"lat": -11.3666, "lon": -29.4793}, "firmware_version": "2.1.0", "pressure_hpa": 990.3}
+{"schema_version": "v9", "device_id": "dev-011", "timestamp": 1796103951494, "temperature": 70.92, "temp_unit": "F", "humidity": "78.8%", "battery_pct": 93, "signal": {"rssi": -100}, "location": {"lat": 56.8608, "lon": 94.7499}, "fw": "3.1.0", "air_quality": {"co2_ppm": 873}}
+{"device_id": "dev-018", "ts": 1796103960, "temp": 20.28, "hum": 71.8}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T06:13:23.494604Z", "temperature_c": 19.37, "humidity": 56.0, "battery": {"pct": 74}, "location": {"lat": 8.0035, "lon": 83.8662}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:50:17.494604Z", "temperature_c": 21.87, "humidity": 30.4, "battery": {"pct": 83}, "location": {"lat": -32.1427, "lon": -101.7556}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:41:11.494604Z", "temperature_c": 17.4, "humidity": 40.0, "battery": {"pct": 53}, "location": {"lat": 59.1103, "lon": -2.2552}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103106494, "temperature": 15.43, "temp_unit": "C", "humidity": "64.2%", "battery_pct": 99, "signal": {"rssi": -89}, "location": {"lat": -50.1554, "lon": -82.987}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103106494, "temperature": 15.43, "temp_unit": "C", "humidity": "64.2%", "battery_pct": 99, "signal": {"rssi": -89}, "location": {"lat": -50.1554, "lon": -82.987}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T05:32:30.494604Z", "temperature_c": 15.93, "humidity": 39.8, "battery": {"pct": 76}, "location": {"lat": -44.0992, "lon": -75.026}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796105887494, "temperature": 14.82, "temp_unit": "C", "humidity": "72.5%", "battery_pct": 76, "signal": {"rssi": -71}, "location": {"lat": -58.5191, "lon": -20.6856}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T06:06:07.494604Z", "temperature_c": 16.99, "humidity": 41.6, "battery": {"pct": 58}, "location": {"lat": -0.8251, "lon": -104.8159}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-008", "timestamp": 1796103316494, "temperature": 63.07, "temp_unit": "F", "humidity": "35.8%", "battery_pct": 84, "signal": {"rssi": -88}, "location": {"lat": -47.1633, "lon": -46.8821}, "fw": "3.1.0"}
+{"device_id": "dev-999", "ts": 1796103834, "temp": 17.25, "hum": 32.5}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796103258494, "temperature": 68.05, "temp_unit": "F", "humidity": "56.7%", "battery_pct": 19, "signal": {"rssi": -65}, "location": {"lat": -30.9091, "lon": -29.7467}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-03T06:24:28.494604+00:00", "temperature_c": 16.53, "humidity": 77.4, "battery": {"pct": 42}, "location": {"lat": -4.6053, "lon": 50.0081}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796103512494, "temperature": 58.86, "temp_unit": "F", "humidity": "38.3%", "battery_pct": 81, "signal": {"rssi": -101}, "location": {"lat": 19.0396, "lon": 51.6567}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796104042494, "temperature": 22.03, "temp_unit": "C", "humidity": "27.0%", "battery_pct": 15, "signal": {"rssi": -53}, "location": {"lat": 56.2114, "lon": 48.3922}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-999", "timestamp": 1796103759494, "temperature": 96.42, "temp_unit": "F", "humidity": "62.3%", "battery_pct": 6, "signal": {"rssi": -52}, "location": {"lat": -12.0459, "lon": 60.6439}, "fw": "3.1.0", "air_quality": {"co2_ppm": 661}}
+{"schema_version": "v2", "deviceId": "dev-019", "timestamp": "2026-12-01T06:09:23.494604Z", "temperature_c": 25.94, "humidity": 49.5, "battery": {"pct": 69}, "location": {"lat": -13.0639, "lon": 65.3621}, "firmware_version": "2.1.0", "pressure_hpa": 1039.9}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T06:16:33.494604Z", "temperature_c": 25.96, "humidity": 44.2, "battery": {"pct": 49}, "location": {"lat": -18.832, "lon": 68.2248}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-011", "timestamp": 1796105993494, "temperature": 14.94, "temp_unit": "C", "humidity": "41.5%", "battery_pct": 91, "signal": {"rssi": -61}, "location": {"lat": 37.2223, "lon": -92.3795}, "fw": "3.1.0"}
+{"device_id": "dev-018", "ts": 1796105613, "temp": 19.43, "hum": 50.4}
+{"device_id": "dev-007", "ts": 1796104427, "temp": 26.6, "hum": 57.6}
+{"schema_version": "v3", "device_id": "dev-004", "timestamp": 1796102994494, "temperature": 24.23, "temp_unit": "C", "humidity": "42.9%", "battery_pct": 86, "signal": {"rssi": -80}, "location": {"lat": -5.0939, "lon": -57.0352}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-012", "timestamp": 1796104827494, "temperature": 67.42, "temp_unit": "F", "humidity": "71.5%", "battery_pct": 83, "signal": {"rssi": -50}, "location": {"lat": 14.0835, "lon": 75.2972}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T06:11:59.494604Z", "temperature_c": 20.07, "humidity": 46.4, "battery": {"pct": 67}, "location": {"lat": 11.5711, "lon": 17.9535}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-006", "timestamp": 1796103996494, "temperature": 23.97, "temp_unit": "C", "humidity": "34.2%", "battery_pct": 50, "signal": {"rssi": -41}, "location": {"lat": -25.3398, "lon": -75.0963}, "fw": "3.1.0"}
+{"device_id": "dev-018", "ts": 1796104198, "temp": 19.07, "hum": 52.0}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T06:05:43.494604Z", "temperature_c": 17.79, "humidity": 37.4, "battery": {"pct": 68}, "location": {"lat": -25.3596, "lon": 67.3776}, "firmware_version": "2.0.1"}
+{"device_id": "dev-018", "ts": 1796102896, "temp": 28.24, "hum": 66.6}
+{"schema_version": "v9", "device_id": "dev-008", "timestamp": 1796105049494, "temperature": 70.95, "temp_unit": "F", "humidity": "73.1%", "battery_pct": 20, "signal": {"rssi": -70}, "location": {"lat": -56.1324, "lon": -56.9243}, "fw": "3.1.0", "air_quality": {"co2_ppm": 777}}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:41:17.494604Z", "temperature_c": 15.77, "humidity": 68.2, "battery": {"pct": 73}, "location": {"lat": 37.6236, "lon": 73.3057}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796105083494, "temperature": 25.02, "temp_unit": "C", "humidity": "56.5%", "battery_pct": 22, "signal": {"rssi": -92}, "location": {"lat": 54.2877, "lon": 3.4596}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T05:36:35.494604Z", "temperature_c": 24.53, "humidity": 64.1, "battery": {"pct": 67}, "location": {"lat": 39.4178, "lon": 62.7537}, "firmware_version": "2.1.0", "pressure_hpa": 1017.9}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103673494, "temperature": 19.17, "temp_unit": "C", "humidity": "68.7%", "battery_pct": 52, "signal": {"rssi": -98}, "location": {"lat": 32.2661, "lon": -23.3158}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103673494, "temperature": 19.17, "temp_unit": "C", "humidity": "68.7%", "battery_pct": 52, "signal": {"rssi": -98}, "location": {"lat": 32.2661, "lon": -23.3158}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:34:35.494604Z", "temperature_c": 28.99, "humidity": 63.4, "battery": {"pct": 59}, "location": {"lat": 42.0127, "lon": 70.9627}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796104885494, "temperature": 20.76, "temp_unit": "C", "battery_pct": 11, "signal": {"rssi": -45}, "location": {"lat": -44.3287, "lon": 84.5814}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-004", "timestamp": 1796102756494, "temperature": 25.02, "temp_unit": "C", "humidity": "79.6%", "battery_pct": 43, "signal": {"rssi": -60}, "location": {"lat": -8.6641, "lon": 118.9666}, "fw": "3.1.0"}
+{"device_id": "dev-012", "ts": 1796105243, "temp": 26.62, "hum": 29.5}
+{"schema_version": "v2", "deviceId": "dev-014", "timestamp": "2026-12-01T05:39:44.494604Z", "temperature_c": 23.88, "humidity": 36.7, "battery": {"pct": 61}, "location": {"lat": -50.6474, "lon": 22.4831}, "firmware_version": "2.1.0", "pressure_hpa": 1021.7}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796103426494, "temperature": 73.78, "temp_unit": "F", "humidity": "32.3%", "battery_pct": 45, "signal": {"rssi": -87}, "location": {"lat": -51.5006, "lon": -28.0632}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T05:40:41.494604Z", "temperature_c": 24.77, "humidity": 54.2, "battery": {"pct": 97}, "location": {"lat": -58.983, "lon": 36.0049}, "firmware_version": "2.1.0", "pressure_hpa": 1024.9}
+{"device_id": "dev-015", "ts": 1796102746, "temp": 21.88, "hum": 36.9}
+{"schema_version": "v9", "device_id": "dev-005", "timestamp": 1796105254494, "temperature": 21.65, "temp_unit": "C", "humidity": "55.4%", "battery_pct": 89, "signal": {"rssi": -78}, "location": {"lat": 12.0009, "lon": 25.8223}, "fw": "3.1.0", "air_quality": {"co2_ppm": 710}}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T05:40:22.494604Z", "temperature_c": 24.07, "humidity": 28.0, "battery": {"pct": 19}, "location": {"lat": 47.7495, "lon": 109.1212}, "firmware_version": "2.1.0", "pressure_hpa": 1018.3}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:59:49.494604Z", "temperature_c": 24.43, "humidity": 72.3, "battery": {"pct": 65}, "location": {"lat": 8.2056, "lon": -32.301}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:59:49.494604Z", "temperature_c": 24.43, "humidity": 72.3, "battery": {"pct": 65}, "location": {"lat": 8.2056, "lon": -32.301}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-009", "timestamp": "2026-12-01T06:09:45.494604Z", "temperature_c": 20.93, "humidity": 27.2, "battery": {"pct": 85}, "location": {"lat": -52.7437, "lon": 69.4296}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796105931494, "temperature": 18.06, "temp_unit": "C", "humidity": "33.4%", "battery_pct": 24, "signal": {"rssi": -108}, "location": {"lat": -49.9684, "lon": -101.0348}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-999", "timestamp": 1796103479494, "temperature": 62.96, "temp_unit": "F", "humidity": "60.4%", "battery_pct": 36, "signal": {"rssi": -51}, "location": {"lat": -22.7797, "lon": -15.0033}, "fw": "3.1.0"}
+{"device_id": "dev-002", "ts": 1796105002, "temp": 18.31, "hum": 34.7}
+{"schema_version": "v3", "device_id": "dev-009", "timestamp": 1796105585494, "temperature": 60.21, "temp_unit": "F", "humidity": "45.5%", "battery_pct": 8, "signal": {"rssi": -82}, "location": {"lat": 29.9732, "lon": 89.6304}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-019", "timestamp": "2026-12-01T05:41:38.494604Z", "temperature_c": 26.88, "humidity": 44.8, "battery": {"pct": 37}, "location": {"lat": -0.0468, "lon": 16.0527}, "firmware_version": "2.0.1"}
+{"device_id": "dev-004", "ts": 1796105333, "temp": 24.57, "hum": 65.7}
+{"device_id": "dev-006", "ts": 1796102756, "temp": 30.79, "hum": 64.3}
+{"device_id": "dev-019", "ts": 1796104741, "temp": 999, "hum": 31.6}
+{"device_id": "dev-015", "ts": 1796102721, "temp": 20.05, "hum": 43.0}
+{"device_id": "dev-015", "ts": 1796104760, "temp": 31.45, "hum": 57.5}
+{"device_id": "dev-001", "ts": 1796104589, "temp": 28.17, "hum": 60.0}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796105843494, "temperature": 22.93, "temp_unit": "C", "battery_pct": 23, "signal": {"rssi": -75}, "location": {"lat": 57.9739, "lon": -19.2442}, "fw": "3.1.0"}
+{"device_id": "dev-017", "ts": 1796104577, "temp": 20.53, "hum": 78.6}
+{"device_id": "dev-014", "ts": 1796103555, "temp": 17.4, "hum": 78.0}
+{"device_id": "dev-011", "ts": 1796104414, "temp": 21.73, "hum": 36.1}
+{"device_id": "dev-018", "ts": 1796104801, "temp": 23.95, "hum": 78.1}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T06:21:43.494604Z", "temperature_c": 24.15, "humidity": 33.2, "battery": {"pct": 11}, "location": {"lat": 25.3389, "lon": 112.416}, "firmware_version": "2.0.1"}
+{"device_id": "dev-001", "ts": 1796104612, "temp": 31.62, "hum": 72.0}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796102867494, "temperature": 72.84, "temp_unit": "F", "humidity": "35.9%", "battery_pct": 80, "signal": {"rssi": -73}, "location": {"lat": -11.9302, "lon": 44.7085}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-007", "timestamp": 1796103623494, "temperature": 65.34, "temp_unit": "F", "battery_pct": 10, "signal": {"rssi": -99}, "location": {"lat": -44.545, "lon": 97.2187}, "fw": "3.1.0"}
+{"device_id": "dev-013", "ts": 1796104236, "temp": 29.45, "hum": "n/a"}
+{"device_id": "dev-008", "ts": 1796103617, "temp": 23.4, "hum": 41.2}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T06:07:28.494604Z", "temperature_c": 15.87, "humidity": 68.7, "battery": {"pct": 74}, "location": {"lat": 58.7284, "lon": 67.6598}, "firmware_version": "2.0.1"}
+{"device_id": "dev-011", "ts": 1796104678, "temp": 15.41, "hum": 39.9}
+{"device_id": "dev-016", "ts": 1796104100, "temp": 17.86, "hum": 37.8}
+{"schema_version": "v3", "device_id": "dev-008", "timestamp": 1796103910494, "temperature": 27.17, "temp_unit": "C", "humidity": "71.6%", "battery_pct": 27, "signal": {"rssi": -70}, "location": {"lat": 35.6869, "lon": -34.8469}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-019", "timestamp": 1796106153494, "temperature": 20.66, "temp_unit": "C", "humidity": "56.2%", "battery_pct": 68, "signal": {"rssi": -109}, "location": {"lat": -42.9477, "lon": 107.6084}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-008", "timestamp": 1796103804494, "temperature": 63.57, "temp_unit": "F", "humidity": "37.0%", "battery_pct": 21, "signal": {"rssi": -83}, "location": {"lat": 3.1738, "lon": -119.836}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-011", "timestamp": 1796106025494, "temperature": 28.58, "temp_unit": "C", "humidity": "75.4%", "battery_pct": 52, "signal": {"rssi": -90}, "location": {"lat": 32.924, "lon": 83.1554}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:34:29.494604Z", "temperature_c": 22.91, "humidity": 77.2, "battery": {"pct": 27}, "location": {"lat": 35.0211, "lon": 110.5589}, "firmware_version": "2.0.1"}
+{"device_id": "dev-020", 
+{"device_id": "dev-019", "ts": 1796104665, "temp": 27.79, "hum": 71.8}
+{"device_id": "dev-999", "ts": 1796103952, "temp": 26.65, "hum": 43.2}
+{"device_id": "dev-999", "ts": 1796103281, "temp": 25.56, "hum": 73.8}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T06:21:11.494604Z", "temperature_c": 15.88, "humidity": 78.3, "battery": {"pct": 74}, "location": {"lat": 46.1462, "lon": -1.6603}, "firmware_version": "2.0.1"}
+{"schema_version": "v9", "device_id": "dev-019", "timestamp": 1796103602494, "temperature": 81.19, "temp_unit": "F", "humidity": "66.7%", "battery_pct": 7, "signal": {"rssi": -80}, "location": {"lat": -32.9301, "lon": -11.691}, "fw": "3.1.0", "air_quality": {"co2_ppm": 453}}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T06:13:29.494604Z", "temperature_c": 21.29, "humidity": 74.4, "battery": {"pct": 66}, "location": {"lat": -48.8274, "lon": 22.5673}, "firmware_version": "2.0.1"}
+{"device_id": "dev-020", "ts": 1796104490, "temp": 15.75, "hum": 33.6}
+{"device_id": "dev-009", "ts": 1796103563, "temp": 21.28, "hum": 27.7}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T05:43:30.494604Z", "temperature_c": 25.61, "humidity": 51.4, "battery": {"pct": 15}, "location": {"lat": -48.3616, "lon": -70.3313}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-016", "timestamp": "2026-12-01T05:51:05.494604Z", "temperature_c": 25.1, "humidity": 60.3, "battery": {"pct": 28}, "location": {"lat": -13.4967, "lon": -30.9551}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T05:27:20.494604Z", "temperature_c": 19.59, "humidity": 39.8, "battery": {"pct": 15}, "location": {"lat": -52.6033, "lon": 60.5364}, "firmware_version": "2.0.1"}
+{"schema_version": "v9", "device_id": "dev-019", "timestamp": 1796105337494, "temperature": 55.31, "temp_unit": "F", "humidity": "70.0%", "battery_pct": 35, "signal": {"rssi": -100}, "location": {"lat": -9.7642, "lon": 8.5235}, "fw": "3.1.0", "air_quality": {"co2_ppm": 602}}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T05:45:29.494604Z", "temperature_c": 18.83, "humidity": 74.5, "battery": {"pct": 20}, "location": {"lat": 36.054, "lon": 42.6084}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-006", "timestamp": 1796105401494, "temperature": 22.93, "temp_unit": "C", "humidity": "48.3%", "battery_pct": 81, "signal": {"rssi": -73}, "location": {"lat": 58.5936, "lon": -15.5056}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:57:59.494604Z", "temperature_c": 19.58, "humidity": 55.6, "battery": {"pct": 6}, "location": {"lat": 6.2465, "lon": 85.5898}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796105808494, "temperature": 19.57, "temp_unit": "C", "humidity": "57.3%", "battery_pct": 17, "signal": {"rssi": -76}, "location": {"lat": 31.0053, "lon": 105.516}, "fw": "3.1.0"}
+{"device_id": "dev-009", "ts": 1796104700, "temp": 23.45, "hum": 61.0}
+{"device_id": "dev-013", "ts": 1796106110, "temp": 13.85, "hum": 63.0}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796105120494, "temperature": 82.87, "temp_unit": "F", "humidity": "71.4%", "battery_pct": 43, "signal": {"rssi": -96}, "location": {"lat": 42.9882, "lon": 44.3645}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:40:24.494604Z", "temperature_c": 26.57, "humidity": 75.2, "battery": {"pct": 52}, "location": {"lat": -11.1396, "lon": -3.7295}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796103362494, "temperature": 76.77, "temp_unit": "F", "humidity": "52.9%", "battery_pct": 29, "signal": {"rssi": -65}, "location": {"lat": -43.722, "lon": 84.3109}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T05:36:22.494604Z", "temperature_c": 23.51, "humidity": 50.5, "battery": {"pct": 35}, "location": {"lat": -12.3669, "lon": 101.5377}, "firmware_version": "2.0.1"}
+{"device_id": "dev-016", "ts": 1796103865, "temp": 26.55, "hum": 55.3}
+{"device_id": "dev-016", "ts": 1796103865, "temp": 26.55, "hum": 55.3}
+{"schema_version": "v2", "deviceId": "dev-019", "timestamp": "2026-12-01T05:31:14.494604Z", "temperature_c": 31.62, "humidity": 60.6, "battery": {"pct": 7}, "location": {"lat": 21.3234, "lon": -55.4199}, "firmware_version": "2.0.1"}
+{"device_id": "dev-016", "ts": 1796105727, "temp": 19.84, "hum": 60.6}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T06:05:41.494604Z", "temperature_c": 17.69, "humidity": 44.2, "battery": {"pct": 84}, "location": {"lat": -29.7602, "lon": -7.9925}, "firmware_version": "2.0.1"}
+{"device_id": "dev-012", "ts": 1796103969, "temp": 24.24, "hum": 60.6}
+{"device_id": "dev-009", "ts": 1796105199, "temp": 15.14, "hum": 60.8}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T05:39:23.494604Z", "temperature_c": 11.75, "humidity": 42.6, "battery": {"pct": 42}, "location": {"lat": -43.2085, "lon": -113.8907}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T05:44:40.494604Z", "temperature_c": 20.3, "humidity": 35.4, "battery": {"pct": 65}, "location": {"lat": 27.186, "lon": -66.6328}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:27:05.494604Z", "temperature_c": 15.71, "humidity": 61.2, "battery": {"pct": 99}, "location": {"lat": 6.9898, "lon": -49.4918}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:38:04.494604Z", "temperature_c": 27.89, "humidity": 37.2, "battery": {"pct": 47}, "location": {"lat": -33.2006, "lon": 89.1437}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T05:52:21.494604Z", "temperature_c": 17.7, "humidity": 28.0, "battery": {"pct": 65}, "location": {"lat": 16.1276, "lon": 19.2751}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T05:48:18.494604Z", "temperature_c": 21.5, "humidity": 72.0, "battery": {"pct": 77}, "location": {"lat": -43.5162, "lon": -71.9288}, "firmware_version": "2.0.1"}
+{"device_id": "dev-006", "ts": 1796103078, "temp": 23.59, "hum": 29.4}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:45:08.494604Z", "temperature_c": 22.53, "humidity": 67.0, "battery": {"pct": 56}, "location": {"lat": -49.435, "lon": 27.4751}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:45:08.494604Z", "temperature_c": 22.53, "humidity": 67.0, "battery": {"pct": 56}, "location": {"lat": -49.435, "lon": 27.4751}, "firmware_version": "2.0.1"}
+{"device_id": "dev-012", "ts": 1796106211, "temp": 16.23, "hum": 74.1}
+{"device_id": "dev-012", "ts": 1796104990, "temp": 25.39, "hum": 57.4}
+{"schema_version": "v3", "device_id": "dev-011", "timestamp": 1796104492494, "temperature": 78.01, "temp_unit": "F", "humidity": "73.8%", "battery_pct": 29, "signal": {"rssi": -61}, "location": {"lat": 59.4567, "lon": -37.7441}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T06:09:10.494604Z", "temperature_c": 21.62, "humidity": 65.4, "battery": {"pct": 88}, "location": {"lat": 10.7631, "lon": -79.4437}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-01T05:41:56.494604Z", "temperature_c": 19.38, "humidity": 27.7, "battery": {"pct": 7}, "location": {"lat": 59.3616, "lon": 38.8728}, "firmware_version": "2.1.0", "pressure_hpa": 986.9}
+{"device_id": "dev-009", "ts": 1796104325, "temp": 20.99, "hum": 62.7}
+{"device_id": "dev-014", "ts": 1796102866, "temp": 18.76, "hum": 74.4}
+{"schema_version": "v2", "deviceId": "dev-009", "timestamp": "2026-12-01T05:27:43.494604Z", "temperature_c": 18.68, "humidity": 63.7, "battery": {"pct": 31}, "location": {"lat": -24.5579, "lon": -110.5426}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:38:37.494604Z", "temperature_c": 21.51, "humidity": 29.9, "battery": {"pct": 16}, "location": {"lat": -46.7483, "lon": 17.7967}, "firmware_version": "2.0.1"}
+{"device_id": "dev-009", "ts": 1796103629, "temp": 23.77, "hum": 41.3}
+{"device_id": "dev-011", "ts": 1796104524, "temp": 36.86, "hum": 65.6}
+{"device_id": "dev-012", "ts": 1796104476, "temp": 25.8, "hum": 65.3}
+{"device_id": "dev-016", "ts": 1796102992, "temp": 20.9, "hum": 48.2}
+{"schema_version": "v3", "device_id": "dev-004", "timestamp": 1796104564494, "temperature": 26.87, "temp_unit": "C", "humidity": "56.3%", "battery_pct": 92, "signal": {"rssi": -56}, "location": {"lat": -7.4205, "lon": 26.7176}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-015", "timestamp": 1796106080494, "temperature": 18.96, "temp_unit": "C", "humidity": "28.5%", "battery_pct": 100, "signal": {"rssi": -68}, "location": {"lat": 18.5968, "lon": -117.0335}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T05:37:29.494604Z", "temperature_c": 21.32, "humidity": 61.4, "battery": {"pct": 54}, "location": {"lat": -30.1708, "lon": -37.0201}, "firmware_version": "2.1.0", "pressure_hpa": 1029.6}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:40:33.494604Z", "temperature_c": 19.87, "humidity": 76.4, "battery": {"pct": 26}, "location": {"lat": 0.6681, "lon": -7.3707}, "firmware_version": "2.1.0", "pressure_hpa": 1009.5}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796104192494, "temperature": 73.81, "temp_unit": "F", "humidity": "47.2%", "battery_pct": 68, "signal": {"rssi": -97}, "location": {"lat": -31.8, "lon": -9.8173}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-001", "timestamp": 1796105848494, "temperature": 29.07, "temp_unit": "C", "humidity": "47.2%", "battery_pct": 84, "signal": {"rssi": -78}, "location": {"lat": -55.7002, "lon": 11.7837}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-015", "timestamp": "2026-12-01T06:01:12.494604Z", "temperature_c": 20.91, "humidity": 37.3, "battery": {"pct": 65}, "location": {"lat": -5.4648, "lon": 14.4362}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T05:32:38.494604Z", "temperature_c": 23.26, "humidity": 61.2, "battery": {"pct": 42}, "location": {"lat": -59.7364, "lon": -34.7666}, "firmware_version": "2.0.1"}
+{"device_id": "dev-006", "ts": 1796104252, "temp": 27.05, "hum": 64.7}
+{"schema_version": "v2", "deviceId": "dev-007", "timestamp": "2026-12-01T05:35:33.494604Z", "temperature_c": 28.13, "humidity": 43.6, "battery": {"pct": 91}, "location": {"lat": 30.8579, "lon": -108.8399}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-019", "timestamp": 1796104203494, "temperature": 78.62, "temp_unit": "F", "humidity": "54.2%", "battery_pct": 70, "signal": {"rssi": -62}, "location": {"lat": -54.1714, "lon": 104.474}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-004", "timestamp": 1796104682494, "temperature": 79.52, "temp_unit": "F", "humidity": "61.2%", "battery_pct": 82, "signal": {"rssi": -71}, "location": {"lat": 12.7393, "lon": -42.7575}, "fw": "3.1.0", "air_quality": {"co2_ppm": 893}}
+{"schema_version": "v9", "device_id": "dev-005", "timestamp": 1796105703494, "temperature": 15.38, "temp_unit": "C", "humidity": "66.2%", "battery_pct": 75, "signal": {"rssi": -67}, "location": {"lat": -24.1304, "lon": 48.3586}, "fw": "3.1.0", "air_quality": {"co2_ppm": 719}}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T05:35:59.494604Z", "temperature_c": 26.04, "humidity": 60.8, "battery": {"pct": 46}, "location": {"lat": 54.9992, "lon": 0.9344}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-019", "timestamp": 1796103931494, "temperature": 84.85, "temp_unit": "F", "battery_pct": 6, "signal": {"rssi": -106}, "location": {"lat": 47.2639, "lon": 8.1367}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T06:10:50.494604Z", "temperature_c": 19.23, "humidity": 39.7, "battery": {"pct": 23}, "location": {"lat": 34.2639, "lon": 116.0478}, "firmware_version": "2.0.1"}
+{"device_id": "dev-018", "ts": 1796106136, "temp": 18.54, "hum": 58.9}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796103430494, "temperature": 26.26, "temp_unit": "C", "battery_pct": 45, "signal": {"rssi": -110}, "location": {"lat": 51.1782, "lon": -26.9869}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-015", "timestamp": 1796102869494, "temperature": 73.54, "temp_unit": "F", "humidity": "64.0%", "battery_pct": 97, "signal": {"rssi": -64}, "location": {"lat": -15.8711, "lon": 21.2125}, "fw": "3.1.0", "air_quality": {"co2_ppm": 490}}
+{"schema_version": "v2", 
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T06:21:45.494604Z", "temperature_c": 24.51, "humidity": 27.8, "battery": {"pct": 67}, "location": {"lat": 51.8858, "lon": 27.7461}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-011", "timestamp": "2026-12-01T05:48:36.494604Z", "temperature_c": 25.63, "humidity": 37.1, "battery": {"pct": 58}, "location": {"lat": -37.9357, "lon": -103.6376}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-007", "timestamp": 1796103551494, "temperature": 19.67, "temp_unit": "C", "battery_pct": 88, "signal": {"rssi": -41}, "location": {"lat": 30.3187, "lon": 7.3197}, "fw": "3.1.0"}
+{"schema_version": "v9", "device_id": "dev-999", "timestamp": 1796103755494, "temperature": 79.02, "temp_unit": "F", "humidity": "75.5%", "battery_pct": 19, "signal": {"rssi": -89}, "location": {"lat": -30.7407, "lon": -110.4295}, "fw": "3.1.0", "air_quality": {"co2_ppm": 770}}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T05:49:22.494604Z", "temperature_c": 23.77, "humidity": 27.4, "battery": {"pct": 17}, "location": {"lat": 47.7938, "lon": -73.797}, "firmware_version": "2.1.0", "pressure_hpa": 1037.4}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T05:49:22.494604Z", "temperature_c": 23.77, "humidity": 27.4, "battery": {"pct": 17}, "location": {"lat": 47.7938, "lon": -73.797}, "firmware_version": "2.1.0", "pressure_hpa": 1037.4}
+{"device_id": "dev-999", "ts": 1796103100, "temp": 16.87, "hum": 36.7}
+{"device_id": "dev-014", "ts": 1796103620, "temp": 22.79, "hum": 62.7}
+{"schema_version": "v2", 
+{"device_id": "dev-018", "ts": 1796106244, "temp": 17.62, "hum": 66.6}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T05:43:04.494604Z", "temperature_c": 16.61, "humidity": 29.8, "battery": {"pct": 89}, "location": {"lat": 31.8329, "lon": -14.9577}, "firmware_version": "2.1.0", "pressure_hpa": 989.4}
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796105060494, "temperature": 76.46, "temp_unit": "F", "humidity": "62.3%", "battery_pct": 6, "signal": {"rssi": -110}, "location": {"lat": 49.7003, "lon": 70.8041}, "fw": "3.1.0"}
+{"device_id": "dev-019", "ts": 1796103825, "temp": 21.31, "hum": 46.7}
+{"device_id": "dev-999", "ts": 1796102781, "temp": 19.05, "hum": 37.1}
+{"device_id": "dev-018", "ts": 1796104379, "temp": 21.77, "hum": 60.5}
+{"schema_version": "v2", "deviceId": "dev-012", "timestamp": "2026-12-01T06:15:43.494604Z", "temperature_c": 20.27, "humidity": 40.7, "battery": {"pct": 47}, "location": {"lat": -51.6229, "lon": -73.5603}, "firmware_version": "2.0.1"}
+{"device_id": "dev-019", "ts": 1796103947, "temp": 18.78, "hum": 45.0}
+{"schema_version": "v2", "deviceId": "dev-014", "timestamp": "2026-12-01T06:05:35.494604Z", "temperature_c": 23.44, "humidity": 65.3, "battery": {"pct": 44}, "location": {"lat": 45.3463, "lon": -8.9164}, "firmware_version": "2.0.1"}
+{"device_id": "dev-003", "ts": 1796102821, "temp": 19.73, "hum": 40.4}
+{"schema_version": "v3", "device_id": "dev-001", "timestamp": 1796102789494, "temperature": 20.74, "temp_unit": "C", "humidity": "57.0%", "battery_pct": 74, "signal": {"rssi": -109}, "location": {"lat": -11.3839, "lon": 21.6087}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T05:31:46.494604Z", "temperature_c": 21.94, "humidity": 57.4, "battery": {"pct": 16}, "location": {"lat": 42.8597, "lon": -87.8685}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T05:37:46.494604Z", "temperature_c": 25.03, "humidity": 49.5, "battery": {"pct": 23}, "location": {"lat": -38.5026, "lon": 107.6908}, "firmware_version": "2.0.1"}
+{"device_id": "dev-008", "ts": 1796103150, "temp": 27.19, "hum": 51.8}
+{"schema_version": "v2", "deviceId": "dev-016", "timestamp": "2026-12-01T05:53:26.494604Z", "temperature_c": 23.05, "humidity": 60.7, "battery": {"pct": 40}, "location": {"lat": -47.613, "lon": 112.4259}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-006", "timestamp": 1796104726494, "temperature": 21.03, "temp_unit": "C", "humidity": "61.0%", "battery_pct": 53, "signal": {"rssi": -68}, "location": {"lat": -16.1644, "lon": 36.8008}, "fw": "3.1.0"}
+{"device_id": "dev-016", "ts": 1796103022, "temp": 15.24, "hum": 52.6}
+{"schema_version": "v3", "device_id": "dev-012", "timestamp": 1796103803494, "temperature": 22.76, "temp_unit": "C", "humidity": "64.5%", "battery_pct": 66, "signal": {"rssi": -101}, "location": {"lat": -45.8004, "lon": -64.7169}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796106177494, "temperature": 71.78, "temp_unit": "F", "humidity": "57.6%", "battery_pct": 26, "signal": {"rssi": -73}, "location": {"lat": -43.8331, "lon": 3.0343}, "fw": "3.1.0"}
+{"device_id": "dev-019", "ts": 1796103657, "temp": 24.61, "hum": 26.0}
+{"schema_version": "v2", "deviceId": "dev-016", "timestamp": "2026-12-01T06:12:50.494604Z", "temperature_c": 22.98, "humidity": 32.8, "battery": {"pct": 70}, "location": {"lat": 9.9175, "lon": 64.1976}, "firmware_version": "2.0.1"}
+{"device_id": "dev-015", "ts": 1796103825, "temp": 27.05, "hum": 57.5}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796102883494, "temperature": 23.33, "temp_unit": "C", "humidity": "51.2%", "battery_pct": 20, "signal": {"rssi": -51}, "location": {"lat": 13.7698, "lon": -110.6312}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-001", "timestamp": 1796103095494, "temperature": 23.82, "temp_unit": "C", "humidity": "62.3%", "battery_pct": 59, "signal": {"rssi": -69}, "location": {"lat": -8.2204, "lon": -19.0358}, "fw": "3.1.0"}
+{"device_id": "dev-012", "ts": 1796103856, "temp": 25.67, "hum": 71.0}
+{"schema_version": "v3", "device_id": "dev-020", "timestamp": 1796102677494, "temperature": 53.1, "temp_unit": "F", "humidity": "54.9%", "battery_pct": 71, "signal": {"rssi": -55}, "location": {"lat": -29.0634, "lon": -118.6873}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-011", "timestamp": "2026-12-01T05:56:34.494604Z", "temperature_c": 20.12, "humidity": 60.8, "battery": {"pct": 51}, "location": {"lat": -29.5641, "lon": 85.1945}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-007", "timestamp": "2026-12-01T05:56:16.494604Z", "temperature_c": 24.21, "humidity": 55.4, "battery": {"pct": 66}, "location": {"lat": 6.9075, "lon": -77.1073}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796103255494, "temperature": 83.23, "temp_unit": "F", "humidity": "31.5%", "battery_pct": 70, "signal": {"rssi": -91}, "location": {"lat": -32.4274, "lon": 67.9462}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-002", "timestamp": 1796105610494, "temperature": 85.32, "temp_unit": "F", "battery_pct": 81, "signal": {"rssi": -95}, "location": {"lat": 16.3052, "lon": 73.0486}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-020", "timestamp": 1796106114494, "temperature": 68.29, "temp_unit": "F", "humidity": "47.0%", "battery_pct": 27, "signal": {"rssi": -103}, "location": {"lat": 18.741, "lon": -51.2474}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T06:04:57.494604Z", "temperature_c": 10.6, "humidity": 35.7, "battery": {"pct": 83}, "location": {"lat": 34.0751, "lon": 2.5315}, "firmware_version": "2.1.0", "pressure_hpa": 982.2}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T06:04:57.494604Z", "temperature_c": 10.6, "humidity": 35.7, "battery": {"pct": 83}, "location": {"lat": 34.0751, "lon": 2.5315}, "firmware_version": "2.1.0", "pressure_hpa": 982.2}
+{"schema_version": "v3", "device_id": "dev-009", "timestamp": 1796103075494, "temperature": 15.99, "temp_unit": "C", "humidity": "47.3%", "battery_pct": 75, "signal": {"rssi": -76}, "location": {"lat": -35.9628, "lon": -116.312}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-012", "timestamp": 1796102928494, "temperature": 26.4, "temp_unit": "C", "humidity": "40.2%", "battery_pct": 38, "signal": {"rssi": -62}, "location": {"lat": 12.7636, "lon": -73.314}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-010", "timestamp": "2026-12-01T06:01:16.494604Z", "temperature_c": 30.52, "humidity": 77.6, "battery": {"pct": 93}, "location": {"lat": 45.1336, "lon": 75.1554}, "firmware_version": "2.0.1"}
+{"schema_version": "v9", "device_id": "dev-008", "timestamp": 1796103166494, "temperature": 19.05, "temp_unit": "C", "humidity": "43.7%", "battery_pct": 66, "signal": {"rssi": -54}, "location": {"lat": 33.0719, "lon": 43.5827}, "fw": "3.1.0", "air_quality": {"co2_ppm": 595}}
+{"device_id": "dev-008", "ts": 1796102991, "temp": 16.99, "hum": 53.4}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796103997494, "temperature": 92.16, "temp_unit": "F", "humidity": "76.2%", "battery_pct": 100, "signal": {"rssi": -64}, "location": {"lat": -2.8133, "lon": -35.1509}, "fw": "3.1.0"}
+{"device_id": "dev-009", "ts": 1796105422, "temp": 23.24, "hum": 71.0}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:32:18.494604Z", "temperature_c": 31.41, "humidity": 72.1, "battery": {"pct": 45}, "location": {"lat": 54.9592, "lon": 83.5225}, "firmware_version": "2.0.1"}
+{"device_id": "dev-009", "ts": 1796104258, "temp": 25.48, "hum": 53.1}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T05:50:10.494604Z", "temperature_c": 29.76, "humidity": 44.1, "battery": {"pct": 20}, "location": {"lat": 43.248, "lon": 66.217}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:38:27.494604Z", "temperature_c": 23.61, "humidity": 42.9, "battery": {"pct": 35}, "location": {"lat": 13.5334, "lon": -57.6718}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:50:26.494604Z", "temperature_c": 28.4, "humidity": 48.3, "battery": {"pct": 56}, "location": {"lat": -9.7088, "lon": 60.527}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-019", "timestamp": "2026-12-01T05:37:39.494604Z", "temperature_c": 22.31, "humidity": 39.8, "battery": {"pct": 23}, "location": {"lat": -31.7034, "lon": -16.2675}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T06:12:25.494604Z", "temperature_c": 24.27, "humidity": 48.2, "battery": {"pct": 73}, "location": {"lat": -43.8634, "lon": 94.3849}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-01T05:25:52.494604Z", "temperature_c": 17.41, "humidity": 63.0, "battery": {"pct": 85}, "location": {"lat": -52.7956, "lon": 75.3163}, "firmware_version": "2.1.0", "pressure_hpa": 1024.7}
+{"schema_version": "v9", "device_id": "dev-018", "timestamp": 1796102951494, "temperature": 19.92, "temp_unit": "C", "humidity": "39.2%", "battery_pct": 30, "signal": {"rssi": -108}, "location": {"lat": -57.6198, "lon": -90.903}, "fw": "3.1.0", "air_quality": {"co2_ppm": 799}}
+{"schema_version": "v3", "device_id": "dev-017", "timestamp": 1796104272494, "temperature": 22.84, "temp_unit": "C", "humidity": "29.3%", "battery_pct": 86, "signal": {"rssi": -83}, "location": {"lat": 13.6397, "lon": -8.6995}, "fw": "3.1.0"}
+{"device_id": "dev-003", "ts": 1796105944, "temp": 16.62, "hum": 33.9}
+{"device_id": "dev-015", "ts": 1796103070, "temp": 25.09, "hum": 57.3}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796105406494, "temperature": 18.39, "temp_unit": "C", "humidity": "34.2%", "battery_pct": 8, "signal": {"rssi": -90}, "location": {"lat": -47.6389, "lon": -104.6898}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T06:13:52.494604Z", "temperature_c": 31.99, "humidity": "n/a", "battery": {"pct": 21}, "location": {"lat": -32.4773, "lon": 57.0224}, "firmware_version": "2.1.0", "pressure_hpa": 1030.3}
+{"device_id": "dev-011", "ts": 1796102729, "temp": 27.85, "hum": 51.2}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:44:08.494604Z", "temperature_c": 16.23, "humidity": 60.0, "battery": {"pct": 44}, "location": {"lat": 7.6781, "lon": 5.6304}, "firmware_version": "2.0.1"}
+{"device_id": "dev-003", "ts": 1796104459, "temp": 17.94, "hum": 41.9}
+{"schema_version": "v3", "device_id": "dev-010", "timestamp": 1796104347494, "temperature": 14.56, "temp_unit": "C", "humidity": "52.1%", "battery_pct": 81, "signal": {"rssi": -69}, "location": {"lat": 30.6567, "lon": -48.0935}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-018", "timestamp": "2026-12-01T05:54:38.494604Z", "temperature_c": 20.33, "humidity": 46.7, "battery": {"pct": 53}, "location": {"lat": -40.4077, "lon": 56.9083}, "firmware_version": "2.1.0", "pressure_hpa": 984.8}
+{"device_id": "dev-020", "ts": 1796102961, "temp": 20.63, "hum": 60.7}
+{"device_id": "dev-015", "ts": 1796103738, "temp": 18.26, "hum": 49.9}
+{"device_id": "dev-015", "ts": 1796103738, "temp": 18.26, "hum": 49.9}
+{"device_id": "dev-010", "ts": 1796105166, "temp": 25.8, "hum": 25.5}
+{"schema_version": "v3", "device_id": "dev-012", "timestamp": 1796104369494, "temperature": 78.44, "temp_unit": "F", "battery_pct": 39, "signal": {"rssi": -90}, "location": {"lat": -56.1915, "lon": -100.7465}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-009", "timestamp": 1796102921494, "temperature": 70.54, "temp_unit": "F", "humidity": "78.6%", "battery_pct": 9, "signal": {"rssi": -65}, "location": {"lat": 25.7619, "lon": -27.6485}, "fw": "3.1.0"}
+{"device_id": "dev-007", "ts": 1796104332, "temp": 22.54, "hum": 46.4}
+{"schema_version": "v3", "device_id": "dev-004", "timestamp": 1796105231494, "temperature": 64.08, "temp_unit": "F", "battery_pct": 60, "signal": {"rssi": -81}, "location": {"lat": -53.7495, "lon": 40.0067}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-013", "timestamp": "2026-12-01T05:30:36.494604Z", "temperature_c": 22.5, "humidity": 38.4, "battery": {"pct": 93}, "location": {"lat": 56.2602, "lon": 19.4585}, "firmware_version": "2.0.1"}
+{"device_id": "dev-006", "ts": 1796104221, "temp": 27.83, "hum": 76.2}
+{"schema_version": "v3", "device_id": "dev-005", "timestamp": 1796104270494, "temperature": 25.77, "temp_unit": "C", "battery_pct": 61, "signal": {"rssi": -64}, "location": {"lat": 57.8011, "lon": 69.2548}, "fw": "3.1.0"}
+{"device_id": "dev-009", "ts": 1796106107, "temp": 16.66, "hum": 41.2}
+{"device_id": "dev-020", "ts": 1796102744, "temp": 22.49, "hum": 55.5}
+{"device_id": "dev-020", "ts": 1796102744, "temp": 22.49, "hum": 55.5}
+{"schema_version": "v9", "device_id": "dev-013", "timestamp": 1796103263494, "temperature": 22.38, "temp_unit": "C", "humidity": "72.1%", "battery_pct": 73, "signal": {"rssi": -89}, "location": {"lat": 33.122, "lon": -62.6912}, "fw": "3.1.0", "air_quality": {"co2_ppm": 749}}
+{"schema_version": "v2", "deviceId": "dev-020", "timestamp": "2026-12-01T06:05:09.494604Z", "temperature_c": 22.89, "humidity": 42.7, "battery": {"pct": 13}, "location": {"lat": 16.9085, "lon": -93.4886}, "firmware_version": "2.1.0", "pressure_hpa": 1036.3}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T05:51:20.494604Z", "temperature_c": 22.46, "humidity": 60.3, "battery": {"pct": 80}, "location": {"lat": -13.3681, "lon": -2.4217}, "firmware_version": "2.0.1"}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796106215494, "temperature": 73.74, "temp_unit": "F", "humidity": "76.2%", "battery_pct": 86, "signal": {"rssi": -47}, "location": {"lat": -34.9514, "lon": -2.0627}, "fw": "3.1.0"}
+{"device_id": "dev-012", "ts": 1796103015, "temp": 19.59, "hum": 39.6}
+{"schema_version": "v2", "deviceId": "dev-008", "timestamp": "2026-12-01T05:48:11.494604Z", "temperature_c": 13.0, "humidity": 46.2, "battery": {"pct": 27}, "location": {"lat": -36.8257, "lon": 37.6504}, "firmware_version": "2.0.1"}
+{"device_id": "dev-999", "ts": 1796103907, "temp": 18.52, "hum": 61.6}
+{"schema_version": "v3", "device_id": "dev-020", "timestamp": 1796104454494, "temperature": 26.31, "temp_unit": "C", "humidity": "76.3%", "battery_pct": 57, "signal": {"rssi": -95}, "location": {"lat": 48.2982, "lon": 12.0195}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-018", "timestamp": 1796105392494, "temperature": 63.55, "temp_unit": "F", "humidity": "66.0%", "battery_pct": 9, "signal": {"rssi": -76}, "location": {"lat": -16.799, "lon": -11.4232}, "fw": "3.1.0"}
+{"device_id": "dev-010", "ts": 1796106242, "temp": 26.47, "hum": 41.5}
+{"device_id": "dev-018", "ts": 1796104174, "temp": 11.3, "hum": 33.5}
+{"device_id": "dev-010", "ts": 1796105892, "temp": 18.05, "hum": 56.4}
+{"device_id": "dev-019", "ts": 1796102912, "temp": 27.62, "hum": 41.5}
+{"schema_version": "v3", "device_id": "dev-014", "timestamp": 1796104562494, "temperature": 18.31, "temp_unit": "C", "battery_pct": 6, "signal": {"rssi": -88}, "location": {"lat": -45.5351, "lon": 64.8936}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-019", "timestamp": 1796105656494, "temperature": 18.41, "temp_unit": "C", "battery_pct": 78, "signal": {"rssi": -104}, "location": {"lat": 20.8362, "lon": 119.3682}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-005", "timestamp": "2026-12-01T06:15:27.494604Z", "temperature_c": 28.85, "humidity": 43.5, "battery": {"pct": 38}, "location": {"lat": -2.8974, "lon": 58.8756}, "firmware_version": "2.1.0", "pressure_hpa": 1010.1}
+{"schema_version": "v3", "device_id": "dev-005", "timestamp": 1796104299494, "temperature": 61.9, "temp_unit": "F", "humidity": "60.9%", "battery_pct": 14, "signal": {"rssi": -74}, "location": {"lat": -36.4681, "lon": 27.8392}, "fw": "3.1.0"}
+{"device_id": "dev-003", "ts": 1796105808, "temp": 19.89, "hum": "n/a"}
+{"device_id": "dev-012", "ts": 1796103744, "temp": 25.92, "hum": 59.3}
+{"device_id": "dev-003", "ts": 1796105808, "temp": 13.89, "hum": 65.7}
+{"schema_version": "v2", "deviceId": "dev-004", "timestamp": "2026-12-01T06:03:39.494604Z", "temperature_c": 20.98, "humidity": 36.5, "battery": {"pct": 38}, "location": {"lat": 4.5607, "lon": -71.0877}, "firmware_version": "2.0.1"}
+{"device_id": "dev-001", "ts": 1796104726, "temp": 22.33, "hum": 57.1}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T05:52:44.494604Z", "temperature_c": 21.64, "humidity": 46.4, "battery": {"pct": 18}, "location": {"lat": -27.4428, "lon": 84.4999}, "firmware_version": "2.1.0", "pressure_hpa": 1032.0}
+{"schema_version": "v3", "device_id": "dev-013", "timestamp": 1796104186494, "temperature": 21.47, "temp_unit": "C", "humidity": "78.7%", "battery_pct": 28, "signal": {"rssi": -65}, "location": {"lat": -48.0476, "lon": -44.2906}, "fw": "3.1.0"}
+{"device_id": "dev-001", "ts": 1796106106, "temp": 22.1, "hum": 43.3}
+{"schema_version": "v9", "device_id": "dev-017", "timestamp": 1796105139494, "temperature": 28.14, "temp_unit": "C", "humidity": "69.7%", "battery_pct": 8, "signal": {"rssi": -75}, "location": {"lat": 15.0951, "lon": 90.8825}, "fw": "3.1.0", "air_quality": {"co2_ppm": 574}}
+{"device_id": "dev-003", "ts": 1796103279, "temp": 12.61, "hum": 58.7}
+{"schema_version": "v2", "deviceId": "dev-011", "timestamp": "2026-12-01T05:53:49.494604Z", "temperature_c": 30.58, "humidity": 54.8, "battery": {"pct": 30}, "location": {"lat": -35.1891, "lon": -86.7416}, "firmware_version": "2.0.1"}
+{"device_id": "dev-017", "ts": 1796105715, "temp": 12.09, "hum": 67.4}
+{"device_id": "dev-006", "ts": 1796104968, "temp": 26.66, "hum": 71.2}
+{"schema_version": "v2", "deviceId": "dev-999", "timestamp": "2026-12-01T05:34:04.494604Z", "temperature_c": 20.71, "humidity": 30.9, "battery": {"pct": 39}, "location": {"lat": -37.8304, "lon": 62.9874}, "firmware_version": "2.0.1"}
+{"device_id": "dev-008", "ts": 1796103453, "temp": 30.59, "hum": 26.4}
+{"schema_version": "v3", "device_id": "dev-006", "timestamp": 1796102778494, "temperature": 17.69, "temp_unit": "C", "humidity": "34.0%", "battery_pct": 57, "signal": {"rssi": -68}, "location": {"lat": -32.8472, "lon": -21.9386}, "fw": "3.1.0"}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T06:12:23.494604Z", "temperature_c": 25.68, "humidity": 76.0, "battery": {"pct": 46}, "location": {"lat": 58.2753, "lon": 88.111}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-002", "timestamp": "2026-12-01T05:42:58.494604Z", "temperature_c": 21.55, "humidity": 42.2, "battery": {"pct": 72}, "location": {"lat": 13.3806, "lon": 58.1923}, "firmware_version": "2.0.1"}
+{"device_id": "dev-004", "ts": 1796104419, "temp": 17.13, "hum": 50.1}
+{"schema_version": "v9", "timestamp": 1796104154494, "temperature": 73.8, "temp_unit": "F", "humidity": "35.4%", "battery_pct": 26, "signal": {"rssi": -94}, "location": {"lat": -7.2535, "lon": 92.2554}, "fw": "3.1.0", "air_quality": {"co2_ppm": 870}}
+{"device_id": "dev-005", "ts": 1796104370, "temp": 9.24, "hum": 70.6}
+{"device_id": "dev-005", "ts": 1796104658, "temp": 17.31, "hum": 34.8}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:35:26.494604Z", "temperature_c": 24.83, "humidity": 65.3, "battery": {"pct": 15}, "location": {"lat": -49.0571, "lon": 49.4944}, "firmware_version": "2.0.1"}
+{"schema_version": "v2", "deviceId": "dev-017", "timestamp": "2026-12-01T05:42:41.494604Z", "temperature_c": 26.64, "humidity": 45.9, "battery": {"pct": 89}, "location": {"lat": 32.1912, "lon": 98.9407}, "firmware_version": "2.0.1"}
+{"device_id": "dev-002", "ts": 1796104550, "temp": 20.49, "hum": 41.9}
+{"schema_version": "v2", "deviceId": "dev-001", "timestamp": "2026-12-01T05:41:58.494604Z", "temperature_c": 22.08, "humidity": 52.4, "battery": {"pct": 68}, "location": {"lat": -0.1629, "lon": 73.7891}, "firmware_version": "2.1.0", "pressure_hpa": 1015.3}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:43:26.494604Z", "temperature_c": 21.22, "humidity": 58.0, "battery": {"pct": 76}, "location": {"lat": -30.6344, "lon": 11.362}, "firmware_version": "2.0.1"}
+{"device_id": "dev-002", "ts": 1796103593, "temp": 20.37, "hum": 26.8}
+{"schema_version": "v2", "deviceId": "dev-006", "timestamp": "2026-12-01T05:38:36.494604Z", "temperature_c": 24.28, "humidity": 40.6, "battery": {"pct": 76}, "location": {"lat": 19.311, "lon": 47.9632}, "firmware_version": "2.1.0", "pressure_hpa": 1007.3}
+{"schema_version": "v2", "deviceId": "dev-003", "timestamp": "2026-12-01T05:32:01.494604Z", "temperature_c": 20.54, "humidity": 45.8, "battery": {"pct": 42}, "location": {"lat": -51.88, "lon": -17.4423}, "firmware_version": "2.0.1"}
+{"device_id": "dev-011", "ts": 1796104110, "temp": 26.57, "hum": 47.8}
+{"schema_version": "v3", "device_id": "dev-003", "timestamp": 1796104287494, "temperature": 69.62, "temp_unit": "F", "humidity": "68.4%", "battery_pct": 78, "signal": {"rssi": -85}, "location": {"lat": 24.8167, "lon": -17.5071}, "fw": "3.1.0"}
+{"schema_version": "v3", "device_id": "dev-999", "timestamp": 1796104230494, "temperature": 15.28, "temp_unit": "C", "battery_pct": 5, "signal": {"rssi": -55}, "location": {"lat": -38.4111, "lon": 26.2574}, "fw": "3.1.0"}
+{"device_id": "dev-007", "ts": 1796102993, "temp": 18.13, "hum": 27.5}
+{"device_id": "dev-003", "ts": 1796105008, "temp": 18.57, "hum": 41.5}
+{"schema_version": "v3", "device_id": "dev-001", "timestamp": 1796102860494, "temperature": 24.02, "temp_unit": "C", "humidity": "43.6%", "battery_pct": 66, "signal": {"rssi": -59}, "location": {"lat": 20.6968, "lon": 99.8791}, "fw": "3.1.0"}
+{"schema_version": "v3", 
+{"device_id": "dev-011", "ts": 1796102994, "temp": 29.7, "hum": 28.6}

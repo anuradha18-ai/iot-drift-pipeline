@@ -1,0 +1,14 @@
+{
+  "contract_version": 1,
+  "compatibility": "BACKWARD",
+  "fields": {
+    "device_id":     {"type": "string",    "required": true},
+    "event_time":    {"type": "timestamp", "required": true},
+    "temperature_c": {"type": "float", "min": -90,  "max": 70},
+    "humidity_pct":  {"type": "float", "min": 0,    "max": 100},
+    "battery_pct":   {"type": "float", "min": 0,    "max": 100},
+    "latitude":      {"type": "float", "min": -90,  "max": 90},
+    "longitude":     {"type": "float", "min": -180, "max": 180},
+    "rssi_dbm":      {"type": "int",   "min": -130, "max": 0}
+  }
+}

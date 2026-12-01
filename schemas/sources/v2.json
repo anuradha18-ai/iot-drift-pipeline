@@ -1,0 +1,13 @@
+{
+  "version": "v2",
+  "description": "Firmware 2.x - camelCase id, ISO-8601 timestamps, nested battery/location",
+  "mappings": {
+    "device_id":     {"path": "deviceId"},
+    "event_time":    {"path": "timestamp", "format": "iso8601"},
+    "temperature_c": {"path": "temperature_c"},
+    "humidity_pct":  {"path": "humidity"},
+    "battery_pct":   {"path": "battery.pct"},
+    "latitude":      {"path": "location.lat"},
+    "longitude":     {"path": "location.lon"}
+  }
+}

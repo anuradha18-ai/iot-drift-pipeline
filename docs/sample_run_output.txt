@@ -1,0 +1,98 @@
+=============== 1. TEST RESULTS ===============
+tests/test_casting.py::test_to_float_accepts[45.2%-45.2] PASSED
+tests/test_casting.py::test_to_float_accepts[ 7 -7.0] PASSED
+tests/test_casting.py::test_to_float_accepts[3-3.0] PASSED
+tests/test_casting.py::test_to_float_rejects[n/a] PASSED
+tests/test_casting.py::test_to_float_rejects[True] PASSED
+tests/test_casting.py::test_to_float_rejects[nan] PASSED
+tests/test_casting.py::test_to_float_rejects[inf] PASSED
+tests/test_casting.py::test_to_float_rejects[None] PASSED
+tests/test_casting.py::test_to_float_rejects[raw5] PASSED
+tests/test_casting.py::test_to_int_rejects_fractions PASSED
+tests/test_casting.py::test_timestamp_formats_converge_to_same_instant[1796126400-epoch_s] PASSED
+tests/test_casting.py::test_timestamp_formats_converge_to_same_instant[1796126400000-epoch_ms] PASSED
+tests/test_casting.py::test_timestamp_formats_converge_to_same_instant[1796126400000-auto] PASSED
+tests/test_casting.py::test_timestamp_formats_converge_to_same_instant[2026-12-01T12:00:00Z-iso8601] PASSED
+tests/test_casting.py::test_timestamp_formats_converge_to_same_instant[2026-12-01T13:30:00+01:30-iso8601] PASSED
+tests/test_casting.py::test_timestamp_rejects[12-epoch_s] PASSED
+tests/test_casting.py::test_timestamp_rejects[garbage-auto] PASSED
+tests/test_casting.py::test_timestamp_rejects[True-auto] PASSED
+tests/test_casting.py::test_timestamp_rejects[1796126400-iso8601] PASSED
+tests/test_casting.py::test_temperature_units PASSED
+tests/test_pipeline.py::test_pipeline_writes_expected_rows PASSED
+tests/test_pipeline.py::test_replayed_batch_is_idempotent PASSED
+tests/test_pipeline.py::test_new_schema_version_hot_reload_evolves_warehouse_without_restart PASSED
+tests/test_pipeline.py::test_sink_failure_retries_then_raises_without_committing PASSED
+tests/test_pipeline.py::test_alert_cooldown_throttles_but_critical_bypasses PASSED
+tests/test_pipeline.py::test_quality_monitor_alerts_only_above_threshold_and_min_volume PASSED
+tests/test_registry.py::test_loads_all_versions PASSED
+tests/test_registry.py::test_hot_reload_adds_version_and_field PASSED
+tests/test_registry.py::test_breaking_contract_change_is_rejected_and_old_registry_kept[<lambda>0] PASSED
+tests/test_registry.py::test_breaking_contract_change_is_rejected_and_old_registry_kept[<lambda>1] PASSED
+tests/test_registry.py::test_breaking_contract_change_is_rejected_and_old_registry_kept[<lambda>2] PASSED
+tests/test_registry.py::test_source_schema_missing_required_mapping_is_rejected PASSED
+tests/test_registry.py::test_assert_backward_compatible_allows_optional_additions PASSED
+tests/test_transform.py::test_every_version_normalises_to_same_canonical_values[payload0-v1] PASSED
+tests/test_transform.py::test_every_version_normalises_to_same_canonical_values[payload1-v2] PASSED
+tests/test_transform.py::test_every_version_normalises_to_same_canonical_values[payload2-v3] PASSED
+tests/test_transform.py::test_new_field_is_preserved_and_flagged PASSED
+tests/test_transform.py::test_missing_optional_field_is_flagged PASSED
+tests/test_transform.py::test_unregistered_version_label_falls_back_to_inference PASSED
+tests/test_transform.py::test_version_can_come_from_kafka_header PASSED
+tests/test_transform.py::test_v1_without_label_is_inferred_but_not_drift PASSED
+tests/test_transform.py::test_rejections[{not json-INVALID_JSON] PASSED
+tests/test_transform.py::test_rejections[[1,2]-NOT_AN_OBJECT] PASSED
+tests/test_transform.py::test_rejections[payload2-UNMAPPABLE_SCHEMA] PASSED
+tests/test_transform.py::test_rejections[payload3-MISSING_REQUIRED] PASSED
+tests/test_transform.py::test_rejections[payload4-MISSING_REQUIRED] PASSED
+tests/test_transform.py::test_rejections[payload5-FUTURE_TIMESTAMP] PASSED
+tests/test_transform.py::test_bad_optional_values_are_nulled_not_rejected PASSED
+tests/test_transform.py::test_unknown_device_is_a_warning PASSED
+============================== 49 passed in 1.70s ==============================
+
+=============== 2. PIPELINE RUN (file replay of sample_data/sample_events.jsonl) ===============
+2026-12-01 06:24:35,563 INFO     iot_pipeline.schema_registry: schema registry loaded: versions=['v1', 'v2', 'v3'] canonical_fields=8
+2026-12-01 06:24:35,594 INFO     iot_pipeline.pipeline: pipeline started (batch_size=100, timeout=5.0s)
+2026-12-01 06:24:35,819 WARNING  iot_pipeline.monitoring: ALERT [WARNING] Schema drift detected on v3 - 6 msgs in batch | declared=v3 inferred=False | new fields=[] | missing fields=['humidity_pct']
+2026-12-01 06:24:35,819 WARNING  iot_pipeline.monitoring: ALERT [WARNING] Schema drift detected on v2 - 8 msgs in batch | declared=v2 inferred=False | new fields=['pressure_hpa'] | missing fields=[]
+2026-12-01 06:24:35,819 WARNING  iot_pipeline.monitoring: ALERT [WARNING] Schema drift detected on v3 - 8 msgs in batch | declared=v9 inferred=True | new fields=['air_quality.co2_ppm'] | missing fields=[]
+2026-12-01 06:24:35,819 WARNING  iot_pipeline.monitoring: ALERT [WARNING] Schema drift detected on v3 - 1 msgs in batch | declared=v3 inferred=False | new fields=['hum'] | missing fields=['humidity_pct']
+2026-12-01 06:24:35,819 INFO     iot_pipeline.pipeline: batch: consumed=100 written=90 dupes=6 rejected=4 drifted=23 warnings={'UNKNOWN_DEVICE': 8, 'OUT_OF_RANGE': 1}
+2026-12-01 06:24:35,837 INFO     iot_pipeline.pipeline: batch: consumed=100 written=96 dupes=0 rejected=4 drifted=18 warnings={'CAST_FAILED': 2, 'UNKNOWN_DEVICE': 6, 'OUT_OF_RANGE': 1}
+2026-12-01 06:24:35,854 INFO     iot_pipeline.pipeline: batch: consumed=100 written=94 dupes=3 rejected=3 drifted=16 warnings={'UNKNOWN_DEVICE': 6, 'OUT_OF_RANGE': 1, 'CAST_FAILED': 1}
+2026-12-01 06:24:35,870 INFO     iot_pipeline.pipeline: batch: consumed=100 written=95 dupes=3 rejected=2 drifted=14 warnings={'UNKNOWN_DEVICE': 5}
+2026-12-01 06:24:35,887 INFO     iot_pipeline.pipeline: batch: consumed=100 written=94 dupes=4 rejected=2 drifted=21 warnings={'CAST_FAILED': 2, 'UNKNOWN_DEVICE': 3}
+2026-12-01 06:24:35,897 INFO     iot_pipeline.pipeline: pipeline stopped cleanly
+
+=============== 3. WAREHOUSE QUERY RESULTS ===============
+
+--- Rows loaded per firmware schema version (values normalised to one canonical form)
+SELECT schema_version, count(*) AS rows, round(avg(temperature_c),2) AS avg_temp_c, round(avg(humidity_pct),1) AS avg_humidity FROM telemetry GROUP BY 1 ORDER BY 1
+schema_version | rows | avg_temp_c | avg_humidity
+v1 | 169 | 21.91 | 52.9
+v2 | 165 | 21.86 | 50.9
+v3 | 135 | 21.77 | 55.6
+
+--- Dead-letter table (rejected messages by reason)
+SELECT reason, count(*) AS messages FROM dead_letter GROUP BY 1 ORDER BY 2 DESC
+reason | messages
+INVALID_JSON | 7
+FUTURE_TIMESTAMP | 5
+UNMAPPABLE_SCHEMA | 3
+
+--- Schema drift log
+SELECT schema_version, inferred, added_fields, missing_fields, sum(message_count) AS messages FROM schema_drift_log GROUP BY ALL ORDER BY 5 DESC
+schema_version | inferred | added_fields | missing_fields | messages
+v2 | False | pressure_hpa |  | 40
+v3 | True | air_quality.co2_ppm |  | 26
+v3 | False |  | humidity_pct | 25
+v3 | False | hum | humidity_pct | 1
+
+--- Sample enriched rows
+SELECT device_id, event_time, temperature_c, temperature_f, humidity_pct, rssi_dbm, region, schema_version, extras FROM telemetry ORDER BY event_time LIMIT 5
+device_id | event_time | temperature_c | temperature_f | humidity_pct | rssi_dbm | region | schema_version | extras
+dev-004 | 2026-12-01 05:24:32.494604 | 23.65 | 74.57 | 30.9 | None | eu-west | v2 | None
+dev-020 | 2026-12-01 05:24:37.494000 | 11.722222222222221 | 53.1 | 54.9 | -55 | eu-west | v3 | None
+dev-018 | 2026-12-01 05:24:46.494000 | 16.21 | 61.18 | 33.5 | -43 | ap-south | v3 | {"air_quality.co2_ppm": 873}
+dev-020 | 2026-12-01 05:24:52.494604 | 23.21 | 73.78 | 61.5 | None | eu-west | v2 | None
+dev-005 | 2026-12-01 05:24:53.494604 | 16.15 | 61.07 | 38.8 | None | us-east | v2 | None

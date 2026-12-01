@@ -1,0 +1,14 @@
+{
+  "version": "v3",
+  "description": "Firmware 3.x - epoch millis, temperature with explicit unit, humidity as 45.2% string, RSSI added",
+  "mappings": {
+    "device_id":     {"path": "device_id"},
+    "event_time":    {"path": "timestamp", "format": "epoch_ms"},
+    "temperature_c": {"path": "temperature", "unit_path": "temp_unit", "default_unit": "C"},
+    "humidity_pct":  {"path": "humidity"},
+    "battery_pct":   {"path": "battery_pct"},
+    "latitude":      {"path": "location.lat"},
+    "longitude":     {"path": "location.lon"},
+    "rssi_dbm":      {"path": "signal.rssi"}
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "description": "Legacy firmware 1.x - flat payload, epoch seconds, no schema_version field",
+  "mappings": {
+    "device_id":     {"path": "device_id"},
+    "event_time":    {"path": "ts", "format": "epoch_s"},
+    "temperature_c": {"path": "temp"},
+    "humidity_pct":  {"path": "hum"}
+  }
+}
