@@ -1,4 +1,4 @@
-
+**Author:** Anuradha Wagh (Roll No. 54)
 # Real-Time IoT Ingestion Pipeline with Schema-Drift Handling
 
 Kafka -> validate / normalise / enrich -> DuckDB warehouse, with versioned schemas that hot-reload
